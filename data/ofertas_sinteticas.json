@@ -1,0 +1,633 @@
+[
+  {
+    "id": "SYN-001",
+    "titulo": "Estágio Backend Developer",
+    "empresa": "TechExemplo",
+    "localizacao": "Porto",
+    "modalidade": "Híbrido",
+    "nivel": "Estágio",
+    "descricao": "Desenvolvimento de APIs REST utilizando C# e .NET. Integração com bases de dados SQL.",
+    "competencias": [
+      "C#",
+      ".NET",
+      "SQL",
+      "REST API"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-002",
+    "titulo": "Técnico de Suporte Informático",
+    "empresa": "InfoExemplo",
+    "localizacao": "Gaia",
+    "modalidade": "Presencial",
+    "nivel": "Júnior",
+    "descricao": "Instalação de equipamentos, manutenção de computadores e suporte a utilizadores.",
+    "competencias": [
+      "Windows",
+      "Hardware",
+      "Redes"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-003",
+    "titulo": "Estágio - Backend Developer",
+    "empresa": "Empresa Fictícia 3",
+    "localizacao": "Matosinhos",
+    "modalidade": "Presencial",
+    "nivel": "Estágio",
+    "descricao": "Oportunidade na área de Desenvolvimento. Procuramos conhecimentos em C#, .NET, SQL, REST API.",
+    "competencias": [
+      "C#",
+      ".NET",
+      "SQL",
+      "REST API"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-004",
+    "titulo": "Estágio - Frontend Developer",
+    "empresa": "Empresa Fictícia 4",
+    "localizacao": "Lisboa",
+    "modalidade": "Híbrido",
+    "nivel": "Estágio",
+    "descricao": "Oportunidade na área de Desenvolvimento. Procuramos conhecimentos em JavaScript, Vue, HTML, CSS.",
+    "competencias": [
+      "JavaScript",
+      "Vue",
+      "HTML",
+      "CSS"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-005",
+    "titulo": "Estágio - Python Developer",
+    "empresa": "Empresa Fictícia 5",
+    "localizacao": "Porto",
+    "modalidade": "Remoto",
+    "nivel": "Estágio",
+    "descricao": "Oportunidade na área de Desenvolvimento. Procuramos conhecimentos em Python, FastAPI, SQL.",
+    "competencias": [
+      "Python",
+      "FastAPI",
+      "SQL"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-006",
+    "titulo": "Estágio - Full Stack Developer",
+    "empresa": "Empresa Fictícia 6",
+    "localizacao": "Gaia",
+    "modalidade": "Presencial",
+    "nivel": "Estágio",
+    "descricao": "Oportunidade na área de Desenvolvimento. Procuramos conhecimentos em React, Node.js, PostgreSQL.",
+    "competencias": [
+      "React",
+      "Node.js",
+      "PostgreSQL"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-007",
+    "titulo": "Estágio - Mobile Developer",
+    "empresa": "Empresa Fictícia 7",
+    "localizacao": "Maia",
+    "modalidade": "Híbrido",
+    "nivel": "Estágio",
+    "descricao": "Oportunidade na área de Desenvolvimento. Procuramos conhecimentos em Kotlin, Android, Git.",
+    "competencias": [
+      "Kotlin",
+      "Android",
+      "Git"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-008",
+    "titulo": "Estágio - Software Engineer",
+    "empresa": "Empresa Fictícia 8",
+    "localizacao": "Matosinhos",
+    "modalidade": "Remoto",
+    "nivel": "Estágio",
+    "descricao": "Oportunidade na área de Desenvolvimento. Procuramos conhecimentos em Java, Spring Boot, Docker.",
+    "competencias": [
+      "Java",
+      "Spring Boot",
+      "Docker"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-009",
+    "titulo": "Estágio - Security Analyst",
+    "empresa": "Empresa Fictícia 9",
+    "localizacao": "Lisboa",
+    "modalidade": "Presencial",
+    "nivel": "Estágio",
+    "descricao": "Oportunidade na área de Cibersegurança. Procuramos conhecimentos em SIEM, Redes, Linux.",
+    "competencias": [
+      "SIEM",
+      "Redes",
+      "Linux"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-010",
+    "titulo": "Estágio - SOC Analyst",
+    "empresa": "Empresa Fictícia 10",
+    "localizacao": "Porto",
+    "modalidade": "Híbrido",
+    "nivel": "Estágio",
+    "descricao": "Oportunidade na área de Cibersegurança. Procuramos conhecimentos em Monitorização, Logs, SIEM.",
+    "competencias": [
+      "Monitorização",
+      "Logs",
+      "SIEM"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-011",
+    "titulo": "Estágio - Cybersecurity Technician",
+    "empresa": "Empresa Fictícia 11",
+    "localizacao": "Gaia",
+    "modalidade": "Remoto",
+    "nivel": "Estágio",
+    "descricao": "Oportunidade na área de Cibersegurança. Procuramos conhecimentos em Firewalls, Vulnerabilidades.",
+    "competencias": [
+      "Firewalls",
+      "Vulnerabilidades"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-012",
+    "titulo": "Estágio - Data Analyst",
+    "empresa": "Empresa Fictícia 12",
+    "localizacao": "Maia",
+    "modalidade": "Presencial",
+    "nivel": "Estágio",
+    "descricao": "Oportunidade na área de Dados e IA. Procuramos conhecimentos em Python, Pandas, SQL.",
+    "competencias": [
+      "Python",
+      "Pandas",
+      "SQL"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-013",
+    "titulo": "Estágio - Data Scientist",
+    "empresa": "Empresa Fictícia 13",
+    "localizacao": "Matosinhos",
+    "modalidade": "Híbrido",
+    "nivel": "Estágio",
+    "descricao": "Oportunidade na área de Dados e IA. Procuramos conhecimentos em Python, Machine Learning.",
+    "competencias": [
+      "Python",
+      "Machine Learning"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-014",
+    "titulo": "Estágio - Data Engineer",
+    "empresa": "Empresa Fictícia 14",
+    "localizacao": "Lisboa",
+    "modalidade": "Remoto",
+    "nivel": "Estágio",
+    "descricao": "Oportunidade na área de Dados e IA. Procuramos conhecimentos em SQL, ETL, Python.",
+    "competencias": [
+      "SQL",
+      "ETL",
+      "Python"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-015",
+    "titulo": "Estágio - QA Tester",
+    "empresa": "Empresa Fictícia 15",
+    "localizacao": "Porto",
+    "modalidade": "Presencial",
+    "nivel": "Estágio",
+    "descricao": "Oportunidade na área de QA e Testes. Procuramos conhecimentos em Testes Manuais, Jira.",
+    "competencias": [
+      "Testes Manuais",
+      "Jira"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-016",
+    "titulo": "Estágio - QA Automation Engineer",
+    "empresa": "Empresa Fictícia 16",
+    "localizacao": "Gaia",
+    "modalidade": "Híbrido",
+    "nivel": "Estágio",
+    "descricao": "Oportunidade na área de QA e Testes. Procuramos conhecimentos em Selenium, Python.",
+    "competencias": [
+      "Selenium",
+      "Python"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-017",
+    "titulo": "Estágio - Software Tester",
+    "empresa": "Empresa Fictícia 17",
+    "localizacao": "Maia",
+    "modalidade": "Remoto",
+    "nivel": "Estágio",
+    "descricao": "Oportunidade na área de QA e Testes. Procuramos conhecimentos em Testes de API, Postman.",
+    "competencias": [
+      "Testes de API",
+      "Postman"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-018",
+    "titulo": "Estágio - Network Technician",
+    "empresa": "Empresa Fictícia 18",
+    "localizacao": "Matosinhos",
+    "modalidade": "Presencial",
+    "nivel": "Estágio",
+    "descricao": "Oportunidade na área de Redes e Sistemas. Procuramos conhecimentos em Cisco, TCP/IP, VLAN.",
+    "competencias": [
+      "Cisco",
+      "TCP/IP",
+      "VLAN"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-019",
+    "titulo": "Estágio - System Administrator",
+    "empresa": "Empresa Fictícia 19",
+    "localizacao": "Lisboa",
+    "modalidade": "Híbrido",
+    "nivel": "Estágio",
+    "descricao": "Oportunidade na área de Redes e Sistemas. Procuramos conhecimentos em Linux, Windows Server.",
+    "competencias": [
+      "Linux",
+      "Windows Server"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-020",
+    "titulo": "Estágio - Cloud Engineer",
+    "empresa": "Empresa Fictícia 20",
+    "localizacao": "Porto",
+    "modalidade": "Remoto",
+    "nivel": "Estágio",
+    "descricao": "Oportunidade na área de Redes e Sistemas. Procuramos conhecimentos em Azure, Docker, Linux.",
+    "competencias": [
+      "Azure",
+      "Docker",
+      "Linux"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-021",
+    "titulo": "Estágio - Marketing Assistant",
+    "empresa": "Empresa Fictícia 21",
+    "localizacao": "Gaia",
+    "modalidade": "Presencial",
+    "nivel": "Estágio",
+    "descricao": "Oportunidade na área de Outras Áreas. Procuramos conhecimentos em Marketing, Redes Sociais.",
+    "competencias": [
+      "Marketing",
+      "Redes Sociais"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-022",
+    "titulo": "Estágio - Accounting Assistant",
+    "empresa": "Empresa Fictícia 22",
+    "localizacao": "Maia",
+    "modalidade": "Híbrido",
+    "nivel": "Estágio",
+    "descricao": "Oportunidade na área de Outras Áreas. Procuramos conhecimentos em Contabilidade, Excel.",
+    "competencias": [
+      "Contabilidade",
+      "Excel"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-023",
+    "titulo": "Júnior - Backend Developer",
+    "empresa": "Empresa Fictícia 23",
+    "localizacao": "Matosinhos",
+    "modalidade": "Remoto",
+    "nivel": "Júnior",
+    "descricao": "Oportunidade na área de Desenvolvimento. Procuramos conhecimentos em C#, .NET, SQL, REST API.",
+    "competencias": [
+      "C#",
+      ".NET",
+      "SQL",
+      "REST API"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-024",
+    "titulo": "Júnior - Frontend Developer",
+    "empresa": "Empresa Fictícia 24",
+    "localizacao": "Lisboa",
+    "modalidade": "Presencial",
+    "nivel": "Júnior",
+    "descricao": "Oportunidade na área de Desenvolvimento. Procuramos conhecimentos em JavaScript, Vue, HTML, CSS.",
+    "competencias": [
+      "JavaScript",
+      "Vue",
+      "HTML",
+      "CSS"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-025",
+    "titulo": "Júnior - Python Developer",
+    "empresa": "Empresa Fictícia 25",
+    "localizacao": "Porto",
+    "modalidade": "Híbrido",
+    "nivel": "Júnior",
+    "descricao": "Oportunidade na área de Desenvolvimento. Procuramos conhecimentos em Python, FastAPI, SQL.",
+    "competencias": [
+      "Python",
+      "FastAPI",
+      "SQL"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-026",
+    "titulo": "Júnior - Full Stack Developer",
+    "empresa": "Empresa Fictícia 26",
+    "localizacao": "Gaia",
+    "modalidade": "Remoto",
+    "nivel": "Júnior",
+    "descricao": "Oportunidade na área de Desenvolvimento. Procuramos conhecimentos em React, Node.js, PostgreSQL.",
+    "competencias": [
+      "React",
+      "Node.js",
+      "PostgreSQL"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-027",
+    "titulo": "Júnior - Mobile Developer",
+    "empresa": "Empresa Fictícia 27",
+    "localizacao": "Maia",
+    "modalidade": "Presencial",
+    "nivel": "Júnior",
+    "descricao": "Oportunidade na área de Desenvolvimento. Procuramos conhecimentos em Kotlin, Android, Git.",
+    "competencias": [
+      "Kotlin",
+      "Android",
+      "Git"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-028",
+    "titulo": "Júnior - Software Engineer",
+    "empresa": "Empresa Fictícia 28",
+    "localizacao": "Matosinhos",
+    "modalidade": "Híbrido",
+    "nivel": "Júnior",
+    "descricao": "Oportunidade na área de Desenvolvimento. Procuramos conhecimentos em Java, Spring Boot, Docker.",
+    "competencias": [
+      "Java",
+      "Spring Boot",
+      "Docker"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-029",
+    "titulo": "Júnior - Security Analyst",
+    "empresa": "Empresa Fictícia 29",
+    "localizacao": "Lisboa",
+    "modalidade": "Remoto",
+    "nivel": "Júnior",
+    "descricao": "Oportunidade na área de Cibersegurança. Procuramos conhecimentos em SIEM, Redes, Linux.",
+    "competencias": [
+      "SIEM",
+      "Redes",
+      "Linux"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-030",
+    "titulo": "Júnior - SOC Analyst",
+    "empresa": "Empresa Fictícia 30",
+    "localizacao": "Porto",
+    "modalidade": "Presencial",
+    "nivel": "Júnior",
+    "descricao": "Oportunidade na área de Cibersegurança. Procuramos conhecimentos em Monitorização, Logs, SIEM.",
+    "competencias": [
+      "Monitorização",
+      "Logs",
+      "SIEM"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-031",
+    "titulo": "Júnior - Cybersecurity Technician",
+    "empresa": "Empresa Fictícia 31",
+    "localizacao": "Gaia",
+    "modalidade": "Híbrido",
+    "nivel": "Júnior",
+    "descricao": "Oportunidade na área de Cibersegurança. Procuramos conhecimentos em Firewalls, Vulnerabilidades.",
+    "competencias": [
+      "Firewalls",
+      "Vulnerabilidades"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-032",
+    "titulo": "Júnior - Data Analyst",
+    "empresa": "Empresa Fictícia 32",
+    "localizacao": "Maia",
+    "modalidade": "Remoto",
+    "nivel": "Júnior",
+    "descricao": "Oportunidade na área de Dados e IA. Procuramos conhecimentos em Python, Pandas, SQL.",
+    "competencias": [
+      "Python",
+      "Pandas",
+      "SQL"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-033",
+    "titulo": "Júnior - Data Scientist",
+    "empresa": "Empresa Fictícia 33",
+    "localizacao": "Matosinhos",
+    "modalidade": "Presencial",
+    "nivel": "Júnior",
+    "descricao": "Oportunidade na área de Dados e IA. Procuramos conhecimentos em Python, Machine Learning.",
+    "competencias": [
+      "Python",
+      "Machine Learning"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-034",
+    "titulo": "Júnior - Data Engineer",
+    "empresa": "Empresa Fictícia 34",
+    "localizacao": "Lisboa",
+    "modalidade": "Híbrido",
+    "nivel": "Júnior",
+    "descricao": "Oportunidade na área de Dados e IA. Procuramos conhecimentos em SQL, ETL, Python.",
+    "competencias": [
+      "SQL",
+      "ETL",
+      "Python"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-035",
+    "titulo": "Júnior - QA Tester",
+    "empresa": "Empresa Fictícia 35",
+    "localizacao": "Porto",
+    "modalidade": "Remoto",
+    "nivel": "Júnior",
+    "descricao": "Oportunidade na área de QA e Testes. Procuramos conhecimentos em Testes Manuais, Jira.",
+    "competencias": [
+      "Testes Manuais",
+      "Jira"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-036",
+    "titulo": "Júnior - QA Automation Engineer",
+    "empresa": "Empresa Fictícia 36",
+    "localizacao": "Gaia",
+    "modalidade": "Presencial",
+    "nivel": "Júnior",
+    "descricao": "Oportunidade na área de QA e Testes. Procuramos conhecimentos em Selenium, Python.",
+    "competencias": [
+      "Selenium",
+      "Python"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-037",
+    "titulo": "Júnior - Software Tester",
+    "empresa": "Empresa Fictícia 37",
+    "localizacao": "Maia",
+    "modalidade": "Híbrido",
+    "nivel": "Júnior",
+    "descricao": "Oportunidade na área de QA e Testes. Procuramos conhecimentos em Testes de API, Postman.",
+    "competencias": [
+      "Testes de API",
+      "Postman"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-038",
+    "titulo": "Júnior - Network Technician",
+    "empresa": "Empresa Fictícia 38",
+    "localizacao": "Matosinhos",
+    "modalidade": "Remoto",
+    "nivel": "Júnior",
+    "descricao": "Oportunidade na área de Redes e Sistemas. Procuramos conhecimentos em Cisco, TCP/IP, VLAN.",
+    "competencias": [
+      "Cisco",
+      "TCP/IP",
+      "VLAN"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-039",
+    "titulo": "Júnior - System Administrator",
+    "empresa": "Empresa Fictícia 39",
+    "localizacao": "Lisboa",
+    "modalidade": "Presencial",
+    "nivel": "Júnior",
+    "descricao": "Oportunidade na área de Redes e Sistemas. Procuramos conhecimentos em Linux, Windows Server.",
+    "competencias": [
+      "Linux",
+      "Windows Server"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  },
+  {
+    "id": "SYN-040",
+    "titulo": "Júnior - Cloud Engineer",
+    "empresa": "Empresa Fictícia 40",
+    "localizacao": "Porto",
+    "modalidade": "Híbrido",
+    "nivel": "Júnior",
+    "descricao": "Oportunidade na área de Redes e Sistemas. Procuramos conhecimentos em Azure, Docker, Linux.",
+    "competencias": [
+      "Azure",
+      "Docker",
+      "Linux"
+    ],
+    "fonte": "sintetica",
+    "url": null
+  }
+]
