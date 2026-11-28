@@ -1,3 +1,4 @@
+# Testa os filtros de ofertas isoladamente e em combinação.
 
 import unittest
 
@@ -5,6 +6,22 @@ from src.filtros import filtrar_ofertas
 
 
 class TestFiltros(unittest.TestCase):
+
+    def test_multiplas_localizacoes(self):
+        ofertas = [
+            {"localizacao": "Lisboa, Porto"},
+            {"localizacao": "Braga"},
+            {"localizacao": "Porto"}
+        ]
+
+        resultado = filtrar_ofertas(
+            ofertas,
+            localizacao="Porto"
+        )
+
+        self.assertEqual(len(resultado), 2)
+        self.assertEqual(resultado[0]["localizacao"], "Lisboa, Porto")
+        self.assertEqual(resultado[1]["localizacao"], "Porto")
 
     def setUp(self):
         """Dados de exemplo para os testes."""

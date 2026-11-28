@@ -1,3 +1,4 @@
+# Verifica o número de ofertas sintéticas, os identificadores e os campos obrigatórios.
 
 import json
 from pathlib import Path

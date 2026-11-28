@@ -1,3 +1,5 @@
+# Acrescenta ofertas sintéticas ao ficheiro JSON até perfazer 40 ofertas.
+
 import json
 from pathlib import Path
 

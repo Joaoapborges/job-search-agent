@@ -1,3 +1,4 @@
+# Filtra as ofertas por localização, nível e modalidade de trabalho.
 
 from src.preparacao import carregar_ofertas
 
@@ -9,9 +10,15 @@ def filtrar_ofertas(ofertas, localizacao=None, nivel=None, modalidade=None):
 
     for oferta in ofertas:
 
-        # Filtrar por localização
-        if localizacao and oferta["localizacao"].casefold() != localizacao.strip().casefold():
-            continue
+        # Filtrar por localização, incluindo ofertas com várias localizações
+        if localizacao:
+            locais = [
+                local.strip().casefold()
+                for local in oferta["localizacao"].split(",")
+            ]
+
+            if localizacao.strip().casefold() not in locais:
+                continue
 
         # Filtrar por nível
         if nivel and oferta["nivel"].casefold() != nivel.strip().casefold():

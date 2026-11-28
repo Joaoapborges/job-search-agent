@@ -1,3 +1,4 @@
+# Carrega as ofertas sintéticas e prepara o texto usado na pesquisa.
 
 import json
 from pathlib import Path

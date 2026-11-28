@@ -1,17 +1,65 @@
+# Executa o protótipo de recomendação com ofertas sintéticas ou reais do ITJobs.
 
-import json
-from pathlib import Path
+import argparse
 
-# Caminho para o ficheiro JSON
-BASE_DIR = Path(__file__).resolve().parent.parent
-CAMINHO = BASE_DIR / "data" / "ofertas_sinteticas.json"
+from src.preparacao import carregar_ofertas, preparar_oferta
+from src.filtros import filtrar_ofertas
+from src.ranking_tfidf import ordenar_por_tfidf
+from src.itjobs_api import pesquisar_ofertas
+from src.normalizacao import normalizar_oferta
 
-# Ler as ofertas
-with open(CAMINHO, "r", encoding="utf-8") as ficheiro:
-    ofertas = json.load(ficheiro)
 
-# Mostrar resultados
-print(f"Total de ofertas: {len(ofertas)}")
+def main():
+    parser = argparse.ArgumentParser()
 
-for oferta in ofertas:
-    print(f"{oferta['id']} - {oferta['titulo']}")
+    parser.add_argument(
+        "--fonte",
+        choices=["sintetica", "itjobs"],
+        default="sintetica"
+    )
+
+    argumentos = parser.parse_args()
+
+    # Obter e preparar as ofertas
+    if argumentos.fonte == "itjobs":
+        ofertas = [
+            preparar_oferta(normalizar_oferta(oferta))
+            for oferta in pesquisar_ofertas(limit=10)
+        ]
+    else:
+        ofertas = carregar_ofertas()
+
+    print(f"Fonte: {argumentos.fonte}")
+    print(f"Ofertas carregadas: {len(ofertas)}")
+
+    # Aplicar os filtros
+    ofertas = filtrar_ofertas(
+        ofertas,
+        localizacao="Porto"
+    )
+
+    # Definir o perfil de pesquisa
+    perfil = (
+        "Estágio em desenvolvimento backend "
+        "com C#, .NET, SQL e APIs REST"
+    )
+
+    # Ordenar por relevância
+    resultados = ordenar_por_tfidf(
+        ofertas, perfil, limite=5
+    )
+
+    print(f"Ofertas após filtragem: {len(ofertas)}")
+    print(f"Perfil: {perfil}")
+    print(f"Recomendações: {len(resultados)}")
+
+    for posicao, oferta in enumerate(resultados, 1):
+        print(
+            f"{posicao}. {oferta['titulo']} "
+            f"| {oferta['empresa']} "
+            f"| Similaridade: {oferta['pontuacao']:.4f}"
+        )
+
+
+if __name__ == "__main__":
+    main()
