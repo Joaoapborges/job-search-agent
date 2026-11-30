@@ -3,8 +3,7 @@
 import unittest
 from unittest.mock import patch, Mock
 
-from src.itjobs_api import pesquisar_ofertas
-
+from src.itjobs_api import pesquisar_ofertas, pesquisar_varios_termos
 
 class TestITJobsAPI(unittest.TestCase):
 
@@ -47,6 +46,18 @@ class TestITJobsAPI(unittest.TestCase):
         ofertas = pesquisar_ofertas()
 
         self.assertEqual(ofertas, [])
+
+    @patch("src.itjobs_api.pesquisar_ofertas")
+    def test_pesquisar_varios_termos(self, mock_pesquisa):
+        mock_pesquisa.side_effect = [
+            [{"id": 1}, {"id": 2}],
+            [{"id": 2}, {"id": 3}]
+        ]
+
+        ofertas = pesquisar_varios_termos("java,software")
+
+        self.assertEqual(len(ofertas), 3)
+        self.assertEqual(mock_pesquisa.call_count, 2)
 
 
 if __name__ == "__main__":

@@ -1,23 +1,21 @@
 # Job Search Agent
 
-AI-powered agent for searching, filtering and ranking job and internship opportunities.
+A project developed for the Artificial Intelligence course at ISLA Gaia.
 
-## About
+The goal is to help users find job and internship opportunities based on their interests, skills and preferences.
 
-This project is developed as part of the Artificial Intelligence course at ISLA Gaia.
+## Features
 
-The goal is to recommend job opportunities according to the user's profile and preferences.
-
-## Technologies
-
-- Python
-- ITJobs API
-- Scikit-learn
-- TF-IDF and Cosine Similarity
-- Sentence Transformers (planned)
-- Unittest
+- Search real job offers using the ITJobs API.
+- Use synthetic data for testing.
+- Search multiple terms and remove duplicate offers.
+- Filter by location, seniority and work model.
+- Rank offers using TF-IDF and Cosine Similarity.
+- Simple web interface using Streamlit.
 
 ## Installation
+
+Install the required dependencies:
 
 ```bash
 pip install -r requirements.txt
@@ -31,41 +29,25 @@ ITJOBS_API_KEY=your_api_key
 
 ## How to Run
 
-Using synthetic data:
+Start the web application:
 
 ```bash
-python -m src.main --fonte sintetica
+python -m streamlit run app.py
 ```
 
-Using real data from ITJobs:
-
-```bash
-python -m src.main --fonte itjobs
-```
-
-## Features
-
-- Synthetic dataset with 40 job offers.
-- Real job offers retrieved from ITJobs.
-- Data normalization and text preparation.
-- Filtering by location, seniority and work model.
-- Keyword-based seniority identification.
-- Ranking using TF-IDF and Cosine Similarity.
-
-## Testing
+## Tests
 
 ```bash
 python -m unittest discover -s tests -v
 ```
 
-Currently, all 27 automated tests pass.
+All 28 automated tests passed in the latest test run.
 
 ## Next Steps
 
 - Semantic similarity using Sentence Transformers.
-- Agent planning, memory and tools.
-- Error recovery.
-- Comparison using Precision@5 and nDCG@5.
+- Agent planning, memory and error recovery.
+- Comparison and evaluation of both ranking methods.
 
 ## Status
 
