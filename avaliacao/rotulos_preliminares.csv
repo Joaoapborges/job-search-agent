@@ -1,0 +1,41 @@
+﻿id;titulo;competencias;B1;B2;S1;S2;D1;D2
+SYN-001;Estágio Backend Developer;C#, .NET, SQL, REST API;2;2;0;0;0;0
+SYN-002;Técnico de Suporte Informático;Windows, Hardware, Redes;0;0;0;0;0;0
+SYN-003;Estágio - Backend Developer;C#, .NET, SQL, REST API;2;2;0;0;0;0
+SYN-004;Estágio - Frontend Developer;JavaScript, Vue, HTML, CSS;0;0;0;0;0;0
+SYN-005;Estágio - Python Developer;Python, FastAPI, SQL;1;1;0;0;0;0
+SYN-006;Estágio - Full Stack Developer;React, Node.js, PostgreSQL;1;1;0;0;0;0
+SYN-007;Estágio - Mobile Developer;Kotlin, Android, Git;0;0;0;0;0;0
+SYN-008;Estágio - Software Engineer;Java, Spring Boot, Docker;1;1;0;0;0;0
+SYN-009;Estágio - Security Analyst;SIEM, Redes, Linux;0;0;2;2;0;0
+SYN-010;Estágio - SOC Analyst;Monitorização, Logs, SIEM;0;0;2;2;0;0
+SYN-011;Estágio - Cybersecurity Technician;Firewalls, Vulnerabilidades;0;0;1;1;0;0
+SYN-012;Estágio - Data Analyst;Python, Pandas, SQL;0;0;0;0;2;2
+SYN-013;Estágio - Data Scientist;Python, Machine Learning;0;0;0;0;1;1
+SYN-014;Estágio - Data Engineer;SQL, ETL, Python;0;0;0;0;1;1
+SYN-015;Estágio - QA Tester;Testes Manuais, Jira;0;0;0;0;0;0
+SYN-016;Estágio - QA Automation Engineer;Selenium, Python;0;0;0;0;0;0
+SYN-017;Estágio - Software Tester;Testes de API, Postman;0;0;0;0;0;0
+SYN-018;Estágio - Network Technician;Cisco, TCP/IP, VLAN;0;0;0;0;0;0
+SYN-019;Estágio - System Administrator;Linux, Windows Server;0;0;0;0;0;0
+SYN-020;Estágio - Cloud Engineer;Azure, Docker, Linux;0;0;0;0;0;0
+SYN-021;Estágio - Marketing Assistant;Marketing, Redes Sociais;0;0;0;0;0;0
+SYN-022;Estágio - Accounting Assistant;Contabilidade, Excel;0;0;0;0;0;0
+SYN-023;Júnior - Backend Developer;C#, .NET, SQL, REST API;2;2;0;0;0;0
+SYN-024;Júnior - Frontend Developer;JavaScript, Vue, HTML, CSS;0;0;0;0;0;0
+SYN-025;Júnior - Python Developer;Python, FastAPI, SQL;1;1;0;0;0;0
+SYN-026;Júnior - Full Stack Developer;React, Node.js, PostgreSQL;1;1;0;0;0;0
+SYN-027;Júnior - Mobile Developer;Kotlin, Android, Git;0;0;0;0;0;0
+SYN-028;Júnior - Software Engineer;Java, Spring Boot, Docker;1;1;0;0;0;0
+SYN-029;Júnior - Security Analyst;SIEM, Redes, Linux;0;0;2;2;0;0
+SYN-030;Júnior - SOC Analyst;Monitorização, Logs, SIEM;0;0;2;2;0;0
+SYN-031;Júnior - Cybersecurity Technician;Firewalls, Vulnerabilidades;0;0;1;1;0;0
+SYN-032;Júnior - Data Analyst;Python, Pandas, SQL;0;0;0;0;2;2
+SYN-033;Júnior - Data Scientist;Python, Machine Learning;0;0;0;0;1;1
+SYN-034;Júnior - Data Engineer;SQL, ETL, Python;0;0;0;0;1;1
+SYN-035;Júnior - QA Tester;Testes Manuais, Jira;0;0;0;0;0;0
+SYN-036;Júnior - QA Automation Engineer;Selenium, Python;0;0;0;0;0;0
+SYN-037;Júnior - Software Tester;Testes de API, Postman;0;0;0;0;0;0
+SYN-038;Júnior - Network Technician;Cisco, TCP/IP, VLAN;0;0;0;0;0;0
+SYN-039;Júnior - System Administrator;Linux, Windows Server;0;0;0;0;0;0
+SYN-040;Júnior - Cloud Engineer;Azure, Docker, Linux;0;0;0;0;0;0

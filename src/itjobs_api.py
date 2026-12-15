@@ -44,25 +44,54 @@ def pesquisar_ofertas(limit=10, pesquisa=None):
     return resposta.json()["results"]
 
 
-def pesquisar_varios_termos(pesquisa="", limit=500):
-    """Pesquisa vários termos e elimina ofertas duplicadas."""
+MAX_TERMOS = 5
 
-    termos = [
-        termo.strip()
-        for termo in pesquisa.split(",")
-        if termo.strip()
-    ]
 
-    if not termos:
-        return pesquisar_ofertas(limit=limit)
+def selecionar_termos(termos):
+    """Preserva a ordem e a grafia da primeira ocorrência de cada termo."""
+    unicos = {}
+    for termo in termos:
+        termo = termo.strip()
+        if termo:
+            unicos.setdefault(termo.casefold(), termo)
+    return list(unicos.values())[:MAX_TERMOS]
+
+
+def consultar_termo(termo, limite, registo):
+    """Repete apenas o pedido afetado por uma falha temporária."""
+    nome = termo or "lista geral"
+    for tentativa in (1, 2):
+        registo.append(f"ITJobs — {nome}, tentativa {tentativa}.")
+        try:
+            return pesquisar_ofertas(limit=limite, pesquisa=termo)
+        except requests.exceptions.SSLError:
+            raise
+        except (requests.Timeout, requests.ConnectionError, requests.HTTPError) as erro:
+            if isinstance(erro, requests.HTTPError):
+                codigo = erro.response.status_code if erro.response is not None else None
+                if codigo not in (408, 500, 502, 503, 504):
+                    raise
+                motivo = f"Erro HTTP {codigo}"
+            elif isinstance(erro, requests.Timeout):
+                motivo = "Tempo de espera excedido"
+            else:
+                motivo = "Falha de ligação"
+            if tentativa == 2:
+                registo.append(f"{motivo}. Limite de tentativas atingido.")
+                raise
+            registo.append(f"{motivo}. Repetir apenas este pedido.")
+
+
+def pesquisar_varios_termos(pesquisa="", limit=500, registo=None):
+    """Pesquisa termos distintos ou a lista geral e elimina duplicados."""
+    termos = selecionar_termos(pesquisa.split(","))
+    if registo is None:
+        registo = []
 
     ofertas_unicas = {}
 
-    for termo in termos:
-        ofertas = pesquisar_ofertas(
-            limit=limit,
-            pesquisa=termo
-        )
+    for termo in termos or [None]:
+        ofertas = consultar_termo(termo, limit, registo)
 
         for oferta in ofertas:
             ofertas_unicas[oferta["id"]] = oferta

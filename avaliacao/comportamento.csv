@@ -1,0 +1,8 @@
+﻿cenario;origem;pedidos;termos;estado;recomendacoes;observacoes
+Planeamento;Regras locais;0;Backend, SQL;Planeado;;{'localizacao': 'Porto'} | TF-IDF (similaridade lexical) | limite 5
+Ampliação;ITJobs simulado;2;Backend / lista geral;Concluída;1;ITJobs — Backend, tentativa 1. | Sem recomendações entre 1 ofertas (0 após filtros). Consultar a lista geral do ITJobs mantendo o perfil e todos os filtros. | ITJobs — lista geral, tentativa 1. | Apresentar recomendações.
+Timeout;ITJobs simulado;2;Backend / Backend;Concluída;1;ITJobs — Backend, tentativa 1. | Tempo de espera excedido. Repetir apenas este pedido. | ITJobs — Backend, tentativa 2. | Apresentar recomendações.
+Chave inválida;ITJobs simulado;1;Backend;Erro;0;ITJobs — Backend, tentativa 1. | Acesso recusado. Verifica a chave do ITJobs.
+Semântica B2;Modelo local real;0;Backend, Full Stack, Cloud;Pesquisar no ITJobs;;Pesquisar as áreas com similaridade igual ou superior a 0.45 (até três). Backend 0.7316, Full Stack 0.5990, Cloud 0.5318
+Semântica S2;Modelo local real;0;Cybersecurity, Networking;Pesquisar no ITJobs;;Pesquisar as áreas com similaridade igual ou superior a 0.45 (até três). Cybersecurity 0.7133, Networking 0.4747
+Semântica D2;Modelo local real;0;Backend;Pesquisar no ITJobs;;Pesquisar as áreas com similaridade igual ou superior a 0.45 (até três). Backend 0.4619

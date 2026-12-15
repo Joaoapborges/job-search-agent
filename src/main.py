@@ -2,6 +2,8 @@
 
 import argparse
 
+from requests import RequestException
+
 from src.preparacao import carregar_ofertas, preparar_oferta
 from src.filtros import filtrar_ofertas
 from src.ranking_tfidf import ordenar_por_tfidf
@@ -10,6 +12,7 @@ from src.normalizacao import normalizar_oferta
 
 
 def main():
+    """Executa a demonstração de TF-IDF no terminal."""
     parser = argparse.ArgumentParser()
 
     parser.add_argument(
@@ -22,10 +25,14 @@ def main():
 
     # Obter e preparar as ofertas
     if argumentos.fonte == "itjobs":
-        ofertas = [
-            preparar_oferta(normalizar_oferta(oferta))
-            for oferta in pesquisar_ofertas(limit=10)
-        ]
+        try:
+            ofertas = [
+                preparar_oferta(normalizar_oferta(oferta))
+                for oferta in pesquisar_ofertas(limit=10)
+            ]
+        except (RequestException, ValueError, KeyError, TypeError):
+            # A mensagem original do pedido pode incluir a chave no URL.
+            parser.exit(1, "Não foi possível carregar as ofertas do ITJobs.\n")
     else:
         ofertas = carregar_ofertas()
 
