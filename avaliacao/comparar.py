@@ -1,6 +1,7 @@
 """Comparação independente dos rankings. Executar com python -m avaliacao.comparar."""
 
 import csv
+from collections import Counter
 from math import log2
 from pathlib import Path
 from statistics import mean
@@ -32,15 +33,46 @@ def guardar(nome, linhas):
 def ler_rotulos(ofertas, perfis):
     """Valida a cobertura do corpus antes de executar qualquer ranking."""
     linhas = ler("rotulos_preliminares.csv")
-    ids = {o["id"] for o in ofertas}
-    if len(linhas) != 40 or len(ids) != 40 or {l["id"] for l in linhas} != ids:
-        raise ValueError("É necessário um rótulo por oferta e perfil nas 40 ofertas.")
+    if not ofertas or not perfis:
+        raise ValueError("A avaliação precisa de pelo menos uma oferta e um perfil.")
+
+    ids = {oferta["id"] for oferta in ofertas}
+    if len(ids) != len(ofertas):
+        raise ValueError("O corpus contém IDs de oferta duplicados.")
+
+    contagens = Counter(linha.get("id") for linha in linhas)
+    if any(not identificador for identificador in contagens):
+        raise ValueError("O ficheiro de rótulos tem linhas sem ID de oferta.")
+    duplicados = sorted(identificador for identificador, total in contagens.items() if total > 1)
+    if duplicados:
+        raise ValueError(f"IDs repetidos no ficheiro de rótulos: {', '.join(duplicados[:5])}.")
+
+    em_falta = sorted(ids - contagens.keys())
+    desconhecidos = sorted(contagens.keys() - ids)
+    if em_falta or desconhecidos:
+        raise ValueError(
+            f"Rótulos incompletos para o corpus de {len(ids)} ofertas. "
+            f"IDs em falta: {len(em_falta)}. IDs fora do corpus: {len(desconhecidos)}."
+        )
+
     rotulos = {}
     for perfil in perfis:
         codigo = perfil["id"]
-        valores = {linha["id"]: int(linha[codigo]) for linha in linhas}
-        if not set(valores.values()) <= {0, 1, 2}:
-            raise ValueError(f"Rótulo inválido em {codigo}. Usa 0, 1 ou 2.")
+        if not codigo or codigo in rotulos:
+            raise ValueError(f"ID de perfil vazio ou repetido: {codigo!r}.")
+        valores = {}
+        for linha in linhas:
+            identificador = linha["id"]
+            try:
+                grau = int(linha.get(codigo) or "")
+            except ValueError:
+                grau = None
+            if grau not in (0, 1, 2):
+                raise ValueError(
+                    f"Rótulo em falta ou inválido para {identificador}, perfil {codigo}. "
+                    "Usa 0, 1 ou 2."
+                )
+            valores[identificador] = grau
         rotulos[codigo] = valores
     return rotulos
 

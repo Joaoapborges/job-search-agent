@@ -11,6 +11,8 @@ from src.preparacao import carregar_ofertas, preparar_oferta
 
 METODO_EMBEDDINGS = "Embeddings (similaridade semântica)"
 METODO_TFIDF = "TF-IDF (similaridade lexical)"
+COMPARAR = "Comparar ambos"
+METODOS = (METODO_TFIDF, METODO_EMBEDDINGS)
 
 
 def planear(preferencias):
@@ -93,25 +95,52 @@ def filtrar_e_recomendar(ofertas, plano, estado):
         estado["etapa"] = "Filtragem"
         ofertas = filtrar_ofertas(ofertas, **plano["filtros"])
     estado["filtradas"] = len(ofertas)
+    if plano["metodo"] == COMPARAR:
+        return comparar_metodos(ofertas, plano, estado)
     if not ofertas:
         return []
 
-    # Importar o scikit-learn apenas quando é necessário ordenar ofertas.
     estado["etapa"] = "Recomendação"
-    if plano["metodo"] == METODO_EMBEDDINGS:
-        try:
-            from src.ranking_embeddings import ordenar_por_embeddings
+    return ordenar(ofertas, plano, plano["metodo"])
 
-            return ordenar_por_embeddings(ofertas, plano["perfil"], limite=plano["limite"])
-        except Exception as erro:
+
+def ordenar(ofertas, plano, metodo):
+    """Carrega apenas o algoritmo escolhido e aplica o limite do plano."""
+    try:
+        if metodo == METODO_EMBEDDINGS:
+            from src.ranking_embeddings import ordenar_por_embeddings as recomendar
+        else:
+            from src.ranking_tfidf import ordenar_por_tfidf as recomendar
+
+        return recomendar(ofertas, plano["perfil"], limite=plano["limite"])
+    except Exception as erro:
+        if metodo == METODO_EMBEDDINGS:
             raise RuntimeError(
                 "Não foi possível carregar ou executar o modelo de embeddings. "
                 "Verifica a ligação à Internet na primeira utilização ou escolhe TF-IDF."
             ) from erro
+        raise RuntimeError("Não foi possível ordenar as ofertas com TF-IDF.") from erro
 
-    from src.ranking_tfidf import ordenar_por_tfidf
 
-    return ordenar_por_tfidf(ofertas, plano["perfil"], limite=plano["limite"])
+def comparar_metodos(ofertas, plano, estado):
+    """Ordena a mesma lista filtrada e isola as falhas de cada método."""
+    resultados = {metodo: [] for metodo in METODOS}
+    estado["erros"] = {}
+    if not ofertas:
+        return resultados
+
+    estado["etapa"] = "Comparação"
+    for metodo in METODOS:
+        estado["ferramentas"].append(metodo)
+        try:
+            resultados[metodo] = ordenar(ofertas, plano, metodo)
+        except RuntimeError as erro:
+            estado["erros"][metodo] = str(erro)
+            estado["decisoes"].append(str(erro))
+        else:
+            total = len(resultados[metodo])
+            estado["decisoes"].append(f"{metodo} — {total} recomendações.")
+    return resultados
 
 
 def registar_erro(estado, mensagem):
@@ -125,6 +154,7 @@ def registar_erro(estado, mensagem):
 def executar_pesquisa(preferencias):
     """Executa o plano e admite uma única ampliação da pesquisa por termos."""
     plano = planear(preferencias)
+    comparar = plano["metodo"] == COMPARAR
     estado = {
         "preferencias": deepcopy(preferencias),
         "plano": [plano],
@@ -165,7 +195,9 @@ def executar_pesquisa(preferencias):
         except RuntimeError as erro:
             return registar_erro(estado, str(erro))
 
-        if resultados or not plano["termos"]:
+        # Só ampliar uma pesquisa comum se nenhum método encontrou ofertas.
+        ha_resultados = any(resultados.values()) if comparar else bool(resultados)
+        if ha_resultados or estado.get("erros") or not plano["termos"]:
             break
 
         estado["decisoes"].append(
@@ -177,11 +209,20 @@ def executar_pesquisa(preferencias):
                      areas_identificadas=[], decisao_semantica="")
         estado["plano"].append(plano)
 
-    estado["recomendadas"] = len(resultados)
-    estado["estado"] = "Concluída" if resultados else "Sem resultados"
+    if comparar:
+        estado["recomendadas"] = {
+            metodo: len(lista) for metodo, lista in resultados.items()
+        }
+    else:
+        estado["recomendadas"] = len(resultados)
+
     estado["etapa"] = "Fim"
-    estado["decisoes"].append(
-        "Apresentar recomendações." if resultados else
-        "Terminar sem recomendações e manter os filtros."
-    )
+    if estado.get("erros"):
+        estado["estado"] = "Erro" if len(estado["erros"]) == len(METODOS) else "Parcial"
+    else:
+        estado["estado"] = "Concluída" if ha_resultados else "Sem resultados"
+        estado["decisoes"].append(
+            "Apresentar recomendações." if ha_resultados else
+            "Terminar sem recomendações e manter os filtros."
+        )
     return resultados, estado

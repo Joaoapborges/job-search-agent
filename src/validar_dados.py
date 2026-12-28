@@ -1,4 +1,4 @@
-# Verifica o número de ofertas sintéticas, os identificadores e os campos obrigatórios.
+# Verifica o corpus sintético, os identificadores e os campos obrigatórios.
 
 import json
 from pathlib import Path
@@ -20,20 +20,28 @@ def validar_ofertas():
     erros = []
     ids = set()
 
-    if len(ofertas) != 40:
-        erros.append(f"Esperadas 40 ofertas, encontradas {len(ofertas)}.")
+    if not isinstance(ofertas, list) or not ofertas:
+        print("O JSON deve conter uma lista com pelo menos uma oferta.")
+        return False
 
     for numero, oferta in enumerate(ofertas, start=1):
+        if not isinstance(oferta, dict):
+            erros.append(f"Oferta {numero}: esperava-se um objeto JSON.")
+            continue
+
         campos_falta = CAMPOS_OBRIGATORIOS - oferta.keys()
 
         if campos_falta:
             erros.append(f"Oferta {numero}: campos em falta: {campos_falta}")
             continue
 
-        if oferta["id"] in ids:
-            erros.append(f"ID duplicado: {oferta['id']}")
-
-        ids.add(oferta["id"])
+        identificador = oferta["id"]
+        if not isinstance(identificador, str) or not identificador.strip():
+            erros.append(f"Oferta {numero}: ID vazio ou inválido.")
+            continue
+        if identificador in ids:
+            erros.append(f"ID duplicado: {identificador}")
+        ids.add(identificador)
 
         if not isinstance(oferta["competencias"], list) or not oferta["competencias"]:
             erros.append(f"Competências inválidas: {oferta['id']}")

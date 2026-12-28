@@ -1,11 +1,24 @@
 # Interface web para demonstrar a pesquisa e recomendação de ofertas.
 
 import streamlit as st
-from src.agente import executar_pesquisa
+from src.agente import COMPARAR, METODOS, executar_pesquisa
 from src.memoria import (
     AREAS, COMPETENCIAS, OPCOES, carregar_preferencias,
     guardar_preferencias, limpar_memoria
 )
+
+
+def apresentar_oferta(posicao, oferta):
+    """Mostra um cartão com a similaridade na escala fixa de 0 a 1."""
+    with st.container(border=True):
+        st.subheader(f"{posicao}. {oferta['titulo']}")
+        st.text(f"Empresa: {oferta['empresa']}\nLocalização: {oferta['localizacao']}\n"
+                f"Senioridade: {oferta['nivel']}\nModalidade: {oferta['modalidade']}")
+        pontos = oferta["pontuacao"]
+        st.progress(min(1.0, max(0.0, pontos)), text=f"Similaridade: {pontos:.4f}")
+        if oferta["url"]:
+            st.link_button("Consultar oferta", oferta["url"])
+
 
 st.set_page_config(
     page_title="Job Search Agent",
@@ -18,21 +31,16 @@ st.caption("Pesquisa e recomendação de ofertas de emprego e estágio")
 with st.sidebar:
     st.subheader("Memória local")
     st.write("A memória é comum a quem usa esta instalação. Não inclui campos de texto.")
-    if st.button("Recuperar preferências"):
+    if "memoria_carregada" not in st.session_state:
         guardadas = carregar_preferencias()
-        if guardadas is None:
-            st.warning("Não há preferências válidas guardadas.")
-        else:
-            # Preencher os controlos antes de o Streamlit os criar.
+        if guardadas:
             st.session_state.update(guardadas.pop("filtros"))
             st.session_state.update(guardadas)
-            for campo in ("descricao", "extras", "localizacao"):
-                st.session_state[campo] = ""
-            st.success("Preferências recuperadas. Volta a preencher os campos de texto.")
-    if st.button("Limpar memória"):
+        st.session_state["memoria_carregada"] = True
+
+    if st.button("Limpar preferências"):
         try:
             limpar_memoria()
-            st.session_state["guardar"] = False
             st.success("Memória local limpa.")
         except OSError:
             st.error("Não foi possível limpar a memória.")
@@ -106,15 +114,11 @@ with st.form("pesquisa"):
         horizontal=True
     )
 
-    guardar = st.checkbox(
-        "Guardar preferências nesta instalação", key="guardar",
-        help="Guarda as opções selecionadas num ficheiro local partilhado. "
-             "Exclui descrição, outras competências e localização."
-    )
     pesquisar = st.form_submit_button("Pesquisar ofertas")
 
 if pesquisar:
 
+    comparar = metodo == COMPARAR
     preferencias = {
         "fonte": fonte,
         "modo": modo,
@@ -134,18 +138,11 @@ if pesquisar:
     }
 
     try:
-        with st.spinner(f"A pesquisar ofertas e a aplicar {metodo}..."):
+        with st.spinner("A pesquisar e a ordenar ofertas..."):
             resultados, estado = executar_pesquisa(preferencias)
     except ValueError as erro:
         st.warning(str(erro))
         st.stop()
-
-    if guardar:
-        try:
-            guardar_preferencias(preferencias)
-            st.success("Preferências guardadas sem campos de texto.")
-        except (OSError, ValueError):
-            st.warning("Não foi possível guardar as preferências.")
 
     with st.expander("Como o agente fez a pesquisa"):
         for numero, plano in enumerate(estado["plano"], 1):
@@ -155,7 +152,11 @@ if pesquisar:
             st.text(plano["recolha"] + (f" — {plano['termos']}" if plano["termos"] else ""))
             for nome, valor in plano["filtros"].items():
                 st.text(f"Filtrar por {nome}: {valor}")
-            st.text(f"Ordenar por {metodo} e apresentar até {limite_resultados} ofertas")
+            if comparar:
+                st.text("Ordenar as mesmas ofertas filtradas com TF-IDF e embeddings "
+                        f"e apresentar até {limite_resultados} ofertas por método.")
+            else:
+                st.text(f"Ordenar por {metodo} e apresentar até {limite_resultados} ofertas")
         st.write("**Ferramentas executadas**")
         st.text(" → ".join(estado["ferramentas"]))
         st.write("**Decisões e tentativas**")
@@ -167,35 +168,47 @@ if pesquisar:
         st.error(estado["erro"])
         st.stop()
 
+    if estado["estado"] != "Erro":
+        try:
+            guardar_preferencias(preferencias)
+            st.caption("Preferências guardadas automaticamente nesta instalação.")
+        except (OSError, ValueError):
+            st.warning("Não foi possível guardar as preferências.")
+
     perfil = estado["plano"][0]["perfil"]
     st.text(f"Perfil analisado: {perfil}")
     st.caption(f"Método utilizado: {metodo}")
 
-    col1, col2, col3 = st.columns(3)
+    metricas = st.columns(2 if comparar else 3)
 
-    col1.metric("Ofertas carregadas", estado["carregadas"])
-    col2.metric("Ofertas filtradas", estado["filtradas"])
-    col3.metric("Recomendações", estado["recomendadas"])
+    metricas[0].metric("Ofertas carregadas", estado["carregadas"])
+    metricas[1].metric("Ofertas analisadas por ambos" if comparar else "Ofertas filtradas", estado["filtradas"])
+    if not comparar:
+        metricas[2].metric("Recomendações", estado["recomendadas"])
 
     st.subheader("Ofertas recomendadas")
 
     if fonte == "Dados sintéticos":
         st.info("Estas ofertas são fictícias.")
 
-    if not resultados:
-        st.warning("Não foram encontradas recomendações.")
-
-    for posicao, oferta in enumerate(resultados, 1):
-        with st.container(border=True):
-            st.subheader(f"{posicao}. {oferta['titulo']}")
-            st.write(f"Empresa: {oferta['empresa']}")
-            st.write(f"Localização: {oferta['localizacao']}")
-            st.write(f"Senioridade: {oferta['nivel']}")
-            st.write(f"Modalidade: {oferta['modalidade']}")
-            # Limitar eventuais desvios de arredondamento ao intervalo da barra.
-            pontuacao = min(1.0, max(0.0, oferta["pontuacao"]))
-            st.write(f"Similaridade: {pontuacao:.4f}")
-            st.progress(pontuacao)
-
-            if oferta["url"]:
-                st.link_button("Consultar oferta", oferta["url"])
+    if comparar:
+        st.info("Compara a posição das ofertas em cada lista. As pontuações de "
+                "similaridade dos dois métodos não são diretamente comparáveis e não representam probabilidades.")
+        for coluna, nome in zip(st.columns(2), METODOS):
+            with coluna:
+                st.subheader(nome)
+                if nome in estado["erros"]:
+                    st.error(estado["erros"][nome])
+                else:
+                    st.caption(f"Recomendações: {estado['recomendadas'][nome]}")
+        # Cada par partilha uma linha, mesmo quando só há cartão de um lado.
+        for indice in range(max(len(resultados[nome]) for nome in METODOS)):
+            for coluna, nome in zip(st.columns(2), METODOS):
+                if indice < len(resultados[nome]):
+                    with coluna:
+                        apresentar_oferta(indice + 1, resultados[nome][indice])
+    else:
+        if not resultados:
+            st.warning("Não foram encontradas recomendações.")
+        for posicao, oferta in enumerate(resultados, 1):
+            apresentar_oferta(posicao, oferta)

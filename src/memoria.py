@@ -3,7 +3,7 @@
 import json
 from pathlib import Path
 
-from src.agente import METODO_EMBEDDINGS, METODO_TFIDF
+from src.agente import COMPARAR, METODOS
 
 
 FICHEIRO = Path(__file__).resolve().parents[1] / "data" / "memoria.json"
@@ -21,7 +21,7 @@ OPCOES = {
     "fonte": ["Dados sintéticos", "ITJobs API"],
     "modo": ["Seleção manual", "Texto livre"],
     "planeamento_semantico": [False, True],
-    "metodo": [METODO_TFIDF, METODO_EMBEDDINGS],
+    "metodo": [*METODOS, COMPARAR],
     "limite": [5, 10, 20],
     "limite_api": [50, 100, 250, 500],
     "nivel": ["Todos", "Estágio", "Júnior", "Intermédio", "Sénior"],

@@ -14,7 +14,8 @@
       "REST API"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Backend"
   },
   {
     "id": "SYN-002",
@@ -30,7 +31,8 @@
       "Redes"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "IT Support"
   },
   {
     "id": "SYN-003",
@@ -47,7 +49,8 @@
       "REST API"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Backend"
   },
   {
     "id": "SYN-004",
@@ -64,7 +67,8 @@
       "CSS"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Frontend"
   },
   {
     "id": "SYN-005",
@@ -80,7 +84,8 @@
       "SQL"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Backend"
   },
   {
     "id": "SYN-006",
@@ -96,7 +101,8 @@
       "PostgreSQL"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Full Stack"
   },
   {
     "id": "SYN-007",
@@ -112,7 +118,8 @@
       "Git"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Mobile"
   },
   {
     "id": "SYN-008",
@@ -128,7 +135,8 @@
       "Docker"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Software"
   },
   {
     "id": "SYN-009",
@@ -144,7 +152,8 @@
       "Linux"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Cybersecurity"
   },
   {
     "id": "SYN-010",
@@ -160,7 +169,8 @@
       "SIEM"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Cybersecurity"
   },
   {
     "id": "SYN-011",
@@ -175,7 +185,8 @@
       "Vulnerabilidades"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Cybersecurity"
   },
   {
     "id": "SYN-012",
@@ -191,7 +202,8 @@
       "SQL"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Data Science"
   },
   {
     "id": "SYN-013",
@@ -206,7 +218,8 @@
       "Machine Learning"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Data Science"
   },
   {
     "id": "SYN-014",
@@ -222,7 +235,8 @@
       "Python"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Data Science"
   },
   {
     "id": "SYN-015",
@@ -237,7 +251,8 @@
       "Jira"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "QA"
   },
   {
     "id": "SYN-016",
@@ -252,7 +267,8 @@
       "Python"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "QA"
   },
   {
     "id": "SYN-017",
@@ -267,7 +283,8 @@
       "Postman"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "QA"
   },
   {
     "id": "SYN-018",
@@ -283,7 +300,8 @@
       "VLAN"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Networking"
   },
   {
     "id": "SYN-019",
@@ -298,7 +316,8 @@
       "Windows Server"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Networking"
   },
   {
     "id": "SYN-020",
@@ -314,7 +333,8 @@
       "Linux"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Cloud"
   },
   {
     "id": "SYN-021",
@@ -329,7 +349,8 @@
       "Redes Sociais"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Marketing"
   },
   {
     "id": "SYN-022",
@@ -344,7 +365,8 @@
       "Excel"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Contabilidade"
   },
   {
     "id": "SYN-023",
@@ -361,7 +383,8 @@
       "REST API"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Backend"
   },
   {
     "id": "SYN-024",
@@ -378,7 +401,8 @@
       "CSS"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Frontend"
   },
   {
     "id": "SYN-025",
@@ -394,7 +418,8 @@
       "SQL"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Backend"
   },
   {
     "id": "SYN-026",
@@ -410,7 +435,8 @@
       "PostgreSQL"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Full Stack"
   },
   {
     "id": "SYN-027",
@@ -426,7 +452,8 @@
       "Git"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Mobile"
   },
   {
     "id": "SYN-028",
@@ -442,7 +469,8 @@
       "Docker"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Software"
   },
   {
     "id": "SYN-029",
@@ -458,7 +486,8 @@
       "Linux"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Cybersecurity"
   },
   {
     "id": "SYN-030",
@@ -474,7 +503,8 @@
       "SIEM"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Cybersecurity"
   },
   {
     "id": "SYN-031",
@@ -489,7 +519,8 @@
       "Vulnerabilidades"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Cybersecurity"
   },
   {
     "id": "SYN-032",
@@ -505,7 +536,8 @@
       "SQL"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Data Science"
   },
   {
     "id": "SYN-033",
@@ -520,7 +552,8 @@
       "Machine Learning"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Data Science"
   },
   {
     "id": "SYN-034",
@@ -536,7 +569,8 @@
       "Python"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Data Science"
   },
   {
     "id": "SYN-035",
@@ -551,7 +585,8 @@
       "Jira"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "QA"
   },
   {
     "id": "SYN-036",
@@ -566,7 +601,8 @@
       "Python"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "QA"
   },
   {
     "id": "SYN-037",
@@ -581,7 +617,8 @@
       "Postman"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "QA"
   },
   {
     "id": "SYN-038",
@@ -597,7 +634,8 @@
       "VLAN"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Networking"
   },
   {
     "id": "SYN-039",
@@ -612,7 +650,8 @@
       "Windows Server"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Networking"
   },
   {
     "id": "SYN-040",
@@ -628,6 +667,1512 @@
       "Linux"
     ],
     "fonte": "sintetica",
-    "url": null
+    "url": null,
+    "categoria": "Cloud"
+  },
+  {
+    "id": "SYN-041",
+    "titulo": "Serviços de faturação",
+    "empresa": "Empresa Fictícia 41",
+    "localizacao": "Braga",
+    "modalidade": "Híbrido",
+    "nivel": "Intermédio",
+    "descricao": "A equipa mantém serviços em C# e .NET que recebem pedidos de faturação, validam transações e guardam o estado em SQL Server. A função inclui desenhar contratos de integração e diagnosticar falhas nos pedidos.",
+    "competencias": [
+      "C#",
+      ".NET",
+      "SQL Server",
+      "REST API"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Backend"
+  },
+  {
+    "id": "SYN-042",
+    "titulo": "Programador de integrações clínicas",
+    "empresa": "Empresa Fictícia 42",
+    "localizacao": "Coimbra",
+    "modalidade": "Presencial",
+    "nivel": "Júnior",
+    "descricao": "Transformar mensagens de marcação em eventos consumidos por aplicações clínicas. Vais tratar reenvios e acompanhar os erros de integração com apoio da equipa.",
+    "competencias": [
+      "Java",
+      "Kotlin",
+      "RabbitMQ",
+      "JSON"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Backend"
+  },
+  {
+    "id": "SYN-043",
+    "titulo": "Engenheiro de processamento de encomendas",
+    "empresa": "Empresa Fictícia 43",
+    "localizacao": "Lisboa",
+    "modalidade": "Remoto",
+    "nivel": "Sénior",
+    "descricao": "Projetar serviços que mantêm encomendas consistentes quando o pagamento ou a expedição falha. A equipa precisa de alguém com experiência em sistemas distribuídos e revisão de contratos.",
+    "competencias": [
+      "Go",
+      "PostgreSQL",
+      "gRPC",
+      "Kafka"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Backend"
+  },
+  {
+    "id": "SYN-044",
+    "titulo": "Desenvolvimento de serviços para biblioteca digital",
+    "empresa": "Empresa Fictícia 44",
+    "localizacao": "Aveiro",
+    "modalidade": "Híbrido",
+    "nivel": "Estágio",
+    "descricao": "Criar endpoints para pesquisa no catálogo e empréstimo de livros digitais. O trabalho tem acompanhamento e inclui testar permissões e documentar os pedidos.",
+    "competencias": [
+      "TypeScript",
+      "NestJS",
+      "OpenAPI",
+      "Redis"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Backend"
+  },
+  {
+    "id": "SYN-045",
+    "titulo": "Programador de APIs para entregas",
+    "empresa": "Empresa Fictícia 45",
+    "localizacao": "Porto",
+    "modalidade": "Remoto",
+    "nivel": "Júnior",
+    "descricao": "Implementar serviços C# que expõem o estado das entregas e validam alterações de morada. Vais escrever consultas SQL e testes de integração sob orientação.",
+    "competencias": [
+      "C#",
+      ".NET",
+      "SQL",
+      "REST API"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Backend"
+  },
+  {
+    "id": "SYN-046",
+    "titulo": "Programador de interfaces para bilheteira",
+    "empresa": "Empresa Fictícia 46",
+    "localizacao": "Porto",
+    "modalidade": "Híbrido",
+    "nivel": "Júnior",
+    "descricao": "Construir o seletor de lugares e o formulário de compra de bilhetes. O objetivo é que leitores de ecrã e navegação por teclado consigam completar a compra.",
+    "competencias": [
+      "React",
+      "TypeScript",
+      "WCAG",
+      "CSS"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Frontend"
+  },
+  {
+    "id": "SYN-047",
+    "titulo": "Desenvolvimento de mapas interativos",
+    "empresa": "Empresa Fictícia 47",
+    "localizacao": "Coimbra",
+    "modalidade": "Presencial",
+    "nivel": "Estágio",
+    "descricao": "Ajudar a mostrar percursos pedonais e paragens num mapa municipal, com atenção ao desempenho em equipamentos mais antigos.",
+    "competencias": [
+      "JavaScript",
+      "MapLibre",
+      "GeoJSON",
+      "HTML"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Frontend"
+  },
+  {
+    "id": "SYN-048",
+    "titulo": "Engenharia de sistemas de design",
+    "empresa": "Empresa Fictícia 48",
+    "localizacao": "Lisboa",
+    "modalidade": "Remoto",
+    "nivel": "Sénior",
+    "descricao": "Coordenar a evolução de componentes reutilizáveis entre quatro produtos. A função inclui definir contratos, guiar migrações e medir regressões visuais.",
+    "competencias": [
+      "Storybook",
+      "React",
+      "TypeScript",
+      "Chromatic"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Frontend"
+  },
+  {
+    "id": "SYN-049",
+    "titulo": "Programador de portais de formação",
+    "empresa": "Empresa Fictícia 49",
+    "localizacao": "Braga",
+    "modalidade": "Remoto",
+    "nivel": "Intermédio",
+    "descricao": "Implementar a pesquisa de cursos e o acompanhamento do progresso num portal de formação. Trabalhar com a equipa editorial para melhorar a apresentação em ecrãs pequenos.",
+    "competencias": [
+      "Svelte",
+      "JavaScript",
+      "CSS",
+      "Playwright"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Frontend"
+  },
+  {
+    "id": "SYN-050",
+    "titulo": "Engenharia de desempenho web",
+    "empresa": "Empresa Fictícia 50",
+    "localizacao": "Aveiro",
+    "modalidade": "Híbrido",
+    "nivel": "Intermédio",
+    "descricao": "Reduzir o tempo de interação numa loja online. O trabalho inclui medir gargalos no navegador, rever o carregamento de imagens e dividir módulos pesados.",
+    "competencias": [
+      "Chrome DevTools",
+      "Vue",
+      "Lighthouse",
+      "Vite"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Frontend"
+  },
+  {
+    "id": "SYN-051",
+    "titulo": "Construção de painéis de energia",
+    "empresa": "Empresa Fictícia 51",
+    "localizacao": "Leiria",
+    "modalidade": "Presencial",
+    "nivel": "Júnior",
+    "descricao": "Implementar gráficos de consumo e filtros por edifício em painéis que recebem medições frequentes. Os endpoints já estão definidos pela equipa de serviços.",
+    "competencias": [
+      "Angular",
+      "TypeScript",
+      "RxJS",
+      "ECharts"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Frontend"
+  },
+  {
+    "id": "SYN-052",
+    "titulo": "Interfaces para formulários públicos",
+    "empresa": "Empresa Fictícia 52",
+    "localizacao": "Viseu",
+    "modalidade": "Híbrido",
+    "nivel": "Intermédio",
+    "descricao": "Orientar pessoas no preenchimento de pedidos com validações claras e passos que conservam o rascunho. A equipa trabalha a acessibilidade e revê sessões anonimizadas de utilização.",
+    "competencias": [
+      "Vue",
+      "TypeScript",
+      "HTML",
+      "Vitest"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Frontend"
+  },
+  {
+    "id": "SYN-053",
+    "titulo": "Programador de componentes de arquivo",
+    "empresa": "Empresa Fictícia 53",
+    "localizacao": "Faro",
+    "modalidade": "Remoto",
+    "nivel": "Júnior",
+    "descricao": "Criar um visualizador de documentos com miniaturas, atalhos de teclado e pesquisa dentro da página. Colaborar com design e testar os componentes em vários navegadores.",
+    "competencias": [
+      "Lit",
+      "JavaScript",
+      "Web Components",
+      "CSS"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Frontend"
+  },
+  {
+    "id": "SYN-054",
+    "titulo": "Aplicações para reservas desportivas",
+    "empresa": "Empresa Fictícia 54",
+    "localizacao": "Guimarães",
+    "modalidade": "Híbrido",
+    "nivel": "Intermédio",
+    "descricao": "Assumir a reserva de campos desde o calendário apresentado ao utilizador até às regras que evitam marcações simultâneas na base de dados.",
+    "competencias": [
+      "Django",
+      "HTMX",
+      "PostgreSQL"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Full Stack"
+  },
+  {
+    "id": "SYN-055",
+    "titulo": "Engenheiro de produto para gestão de inventário",
+    "empresa": "Empresa Fictícia 55",
+    "localizacao": "Porto",
+    "modalidade": "Remoto",
+    "nivel": "Sénior",
+    "descricao": "Liderar a entrega de reconciliações de stock, incluindo a interface dos armazéns, a API e a migração de dados. Acompanhar a funcionalidade após entrada em produção.",
+    "competencias": [
+      "React",
+      "Go",
+      "PostgreSQL",
+      "OpenAPI"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Full Stack"
+  },
+  {
+    "id": "SYN-056",
+    "titulo": "Portal de voluntariado",
+    "empresa": "Empresa Fictícia 56",
+    "localizacao": "Aveiro",
+    "modalidade": "Presencial",
+    "nivel": "Estágio",
+    "descricao": "Desenvolver com acompanhamento o formulário de inscrição em turnos e o serviço que confirma vagas. O estágio inclui testes de aceitação com os coordenadores locais.",
+    "competencias": [
+      "Laravel",
+      "PHP",
+      "Alpine.js",
+      "MySQL"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Full Stack"
+  },
+  {
+    "id": "SYN-057",
+    "titulo": "Programador de plataforma de manutenção",
+    "empresa": "Empresa Fictícia 57",
+    "localizacao": "Viseu",
+    "modalidade": "Híbrido",
+    "nivel": "Júnior",
+    "descricao": "Implementar a página de pedidos de reparação e a API que encaminha cada pedido para a equipa certa. Ajudar a melhorar notificações e pesquisa no histórico.",
+    "competencias": [
+      "Vue",
+      "Node.js",
+      "SQLite",
+      "Vitest"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Full Stack"
+  },
+  {
+    "id": "SYN-058",
+    "titulo": "Produto para gestão de alojamento",
+    "empresa": "Empresa Fictícia 58",
+    "localizacao": "Faro",
+    "modalidade": "Remoto",
+    "nivel": "Intermédio",
+    "descricao": "Construir a configuração de disponibilidades no browser e gerir no servidor os conflitos entre calendários de alojamento. Definir o esquema dos dados e validar a sincronização.",
+    "competencias": [
+      "Next.js",
+      "TypeScript",
+      "Prisma",
+      "PostgreSQL"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Full Stack"
+  },
+  {
+    "id": "SYN-059",
+    "titulo": "Portal de ordens de reparação",
+    "empresa": "Empresa Fictícia 59",
+    "localizacao": "Braga",
+    "modalidade": "Presencial",
+    "nivel": "Intermédio",
+    "descricao": "Entregar de ponta a ponta um fluxo de autorização de reparações, desde a interface da oficina até às permissões e ao histórico persistido.",
+    "competencias": [
+      "Angular",
+      "ASP.NET Core",
+      "SQL Server"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Full Stack"
+  },
+  {
+    "id": "SYN-060",
+    "titulo": "Aplicação de requisições para laboratórios",
+    "empresa": "Empresa Fictícia 60",
+    "localizacao": "Coimbra",
+    "modalidade": "Híbrido",
+    "nivel": "Júnior",
+    "descricao": "Criar formulários de requisição de material e o serviço que atualiza os saldos. As alterações incluem a página de aprovação e testes para pedidos concorrentes.",
+    "competencias": [
+      "Ruby on Rails",
+      "Hotwire",
+      "PostgreSQL"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Full Stack"
+  },
+  {
+    "id": "SYN-061",
+    "titulo": "Engenharia de produto para mapas logísticos",
+    "empresa": "Empresa Fictícia 61",
+    "localizacao": "Lisboa",
+    "modalidade": "Híbrido",
+    "nivel": "Sénior",
+    "descricao": "Conduzir mudanças no painel de planeamento de entregas e nos serviços de cálculo de rotas. A função inclui escolher limites da API e monitorizar as novas versões.",
+    "competencias": [
+      "SvelteKit",
+      "Kotlin",
+      "PostGIS",
+      "Grafana"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Full Stack"
+  },
+  {
+    "id": "SYN-062",
+    "titulo": "Programador de aplicações de bancada",
+    "empresa": "Empresa Fictícia 62",
+    "localizacao": "Leiria",
+    "modalidade": "Presencial",
+    "nivel": "Júnior",
+    "descricao": "Melhorar uma aplicação instalada em computadores de laboratório. O trabalho envolve importar resultados de instrumentos e tratar incompatibilidades nos ficheiros recebidos.",
+    "competencias": [
+      "C#",
+      "WPF",
+      "CSV",
+      "NUnit"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Software"
+  },
+  {
+    "id": "SYN-063",
+    "titulo": "Engenheiro de simulação industrial",
+    "empresa": "Empresa Fictícia 63",
+    "localizacao": "Aveiro",
+    "modalidade": "Híbrido",
+    "nivel": "Sénior",
+    "descricao": "Desenvolver e verificar módulos de simulação de linhas de produção. A função inclui perfilar o simulador e comparar resultados com medições de bancada.",
+    "competencias": [
+      "C++",
+      "CMake",
+      "Git",
+      "GoogleTest"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Software"
+  },
+  {
+    "id": "SYN-064",
+    "titulo": "Ferramentas de automatização editorial",
+    "empresa": "Empresa Fictícia 64",
+    "localizacao": "Lisboa",
+    "modalidade": "Remoto",
+    "nivel": "Estágio",
+    "descricao": "Criar ferramentas de linha de comandos para validar ficheiros editoriais antes da publicação. Vais trabalhar com casos de teste escritos por quem prepara as edições.",
+    "competencias": [
+      "Python",
+      "XML",
+      "pytest",
+      "CLI"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Software"
+  },
+  {
+    "id": "SYN-065",
+    "titulo": "Desenvolvimento de componentes de cartografia",
+    "empresa": "Empresa Fictícia 65",
+    "localizacao": "Coimbra",
+    "modalidade": "Híbrido",
+    "nivel": "Intermédio",
+    "descricao": "Manter uma biblioteca de conversão de formatos geográficos usada por aplicações de secretária. Investigar discrepâncias de precisão e compatibilidade entre versões.",
+    "competencias": [
+      "Rust",
+      "GDAL",
+      "GeoPackage",
+      "Git"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Software"
+  },
+  {
+    "id": "SYN-066",
+    "titulo": "Programador de ferramentas para edição de som",
+    "empresa": "Empresa Fictícia 66",
+    "localizacao": "Porto",
+    "modalidade": "Remoto",
+    "nivel": "Intermédio",
+    "descricao": "Melhorar a interface de uma aplicação de edição de gravações e a exportação de ficheiros longos. Investigar bloqueios que surgem no processamento em segundo plano.",
+    "competencias": [
+      "C++",
+      "Qt",
+      "FFmpeg",
+      "CMake"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Software"
+  },
+  {
+    "id": "SYN-067",
+    "titulo": "Aplicações internas para planeamento ferroviário",
+    "empresa": "Empresa Fictícia 67",
+    "localizacao": "Entroncamento",
+    "modalidade": "Presencial",
+    "nivel": "Júnior",
+    "descricao": "Corrigir e testar regras de horários num programa usado pelos planeadores. Vais acompanhar uma pessoa da equipa na revisão dos cenários de conflito.",
+    "competencias": [
+      "Java",
+      "JavaFX",
+      "JUnit",
+      "Git"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Software"
+  },
+  {
+    "id": "SYN-068",
+    "titulo": "Engenheiro de bibliotecas financeiras",
+    "empresa": "Empresa Fictícia 68",
+    "localizacao": "Lisboa",
+    "modalidade": "Híbrido",
+    "nivel": "Sénior",
+    "descricao": "Rever a arquitetura de uma biblioteca de cálculo de comissões, documentar as regras de arredondamento e manter a compatibilidade das interfaces para as aplicações clientes.",
+    "competencias": [
+      "Kotlin",
+      "Gradle",
+      "JUnit",
+      "BigDecimal"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Software"
+  },
+  {
+    "id": "SYN-069",
+    "titulo": "Programador de utilitários de dados locais",
+    "empresa": "Empresa Fictícia 69",
+    "localizacao": "Braga",
+    "modalidade": "Remoto",
+    "nivel": "Intermédio",
+    "descricao": "Criar um utilitário de secretária para organizar lotes de ficheiros e recuperar operações interrompidas. Trabalhar na integridade dos dados e na atualização da aplicação.",
+    "competencias": [
+      "Python",
+      "PySide",
+      "SQLite",
+      "pytest"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Software"
+  },
+  {
+    "id": "SYN-070",
+    "titulo": "Analista de deteção e resposta",
+    "empresa": "Empresa Fictícia 70",
+    "localizacao": "Lisboa",
+    "modalidade": "Híbrido",
+    "nivel": "Intermédio",
+    "descricao": "Operar a triagem num centro de operações de segurança, juntar registos de várias fontes e transformar incidentes recorrentes em regras de deteção com cobertura verificável.",
+    "competencias": [
+      "SIEM",
+      "Microsoft Sentinel",
+      "KQL",
+      "Logs"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Cybersecurity"
+  },
+  {
+    "id": "SYN-071",
+    "titulo": "Especialista em identidade e acessos",
+    "empresa": "Empresa Fictícia 71",
+    "localizacao": "Porto",
+    "modalidade": "Remoto",
+    "nivel": "Sénior",
+    "descricao": "Rever concessões de acesso, reduzir privilégios excessivos e desenhar processos de aprovação e recuperação de contas para várias aplicações internas.",
+    "competencias": [
+      "IAM",
+      "Entra ID",
+      "RBAC",
+      "SAML"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Cybersecurity"
+  },
+  {
+    "id": "SYN-072",
+    "titulo": "Monitorização de eventos de identidade",
+    "empresa": "Empresa Fictícia 72",
+    "localizacao": "Braga",
+    "modalidade": "Híbrido",
+    "nivel": "Júnior",
+    "descricao": "Investigar alertas de acesso a contas e distinguir tentativas de intrusão de erros de configuração. Preparar um resumo dos registos e encaminhar os incidentes confirmados.",
+    "competencias": [
+      "Linux",
+      "Logs",
+      "Entra ID",
+      "SIEM"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Cybersecurity"
+  },
+  {
+    "id": "SYN-073",
+    "titulo": "Analista de risco tecnológico",
+    "empresa": "Empresa Fictícia 73",
+    "localizacao": "Setúbal",
+    "modalidade": "Presencial",
+    "nivel": "Intermédio",
+    "descricao": "Identificar lacunas nos controlos de sistemas usados por fornecedores, acompanhar correções e organizar evidências para auditorias periódicas.",
+    "competencias": [
+      "ISO 27001",
+      "Gestão de Risco",
+      "Auditoria"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Cybersecurity"
+  },
+  {
+    "id": "SYN-074",
+    "titulo": "Engenharia de plataformas Azure",
+    "empresa": "Empresa Fictícia 74",
+    "localizacao": "Lisboa",
+    "modalidade": "Híbrido",
+    "nivel": "Intermédio",
+    "descricao": "Administrar redes virtuais, permissões e capacidade dos ambientes na Azure. A equipa mantém aplicações em Docker e trabalha na fiabilidade e no custo da infraestrutura.",
+    "competencias": [
+      "Azure",
+      "Docker",
+      "Terraform",
+      "Kubernetes"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Cloud"
+  },
+  {
+    "id": "SYN-075",
+    "titulo": "Operações de continuidade na nuvem",
+    "empresa": "Empresa Fictícia 75",
+    "localizacao": "Porto",
+    "modalidade": "Remoto",
+    "nivel": "Júnior",
+    "descricao": "Verificar cópias de segurança em contas AWS e acompanhar exercícios de restauro. Registar tempos de recuperação e escalar falhas de configuração.",
+    "competencias": [
+      "AWS",
+      "S3",
+      "AWS Backup",
+      "CloudWatch"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Cloud"
+  },
+  {
+    "id": "SYN-076",
+    "titulo": "Engenheiro de migração de sistemas",
+    "empresa": "Empresa Fictícia 76",
+    "localizacao": "Braga",
+    "modalidade": "Híbrido",
+    "nivel": "Sénior",
+    "descricao": "Planear a transferência de aplicações antigas para serviços geridos, escolhendo a ordem de migração e as condições de reversão. Coordenar a validação após cada passagem.",
+    "competencias": [
+      "Google Cloud",
+      "Compute Engine",
+      "Redes",
+      "Terraform"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Cloud"
+  },
+  {
+    "id": "SYN-077",
+    "titulo": "Gestão de custos de infraestrutura",
+    "empresa": "Empresa Fictícia 77",
+    "localizacao": "Coimbra",
+    "modalidade": "Remoto",
+    "nivel": "Intermédio",
+    "descricao": "Relacionar faturação da nuvem com utilização efetiva, experimentar alterações ao escalonamento e acordar orçamentos com as equipas responsáveis.",
+    "competencias": [
+      "FinOps",
+      "BigQuery",
+      "SQL",
+      "Google Cloud"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Cloud"
+  },
+  {
+    "id": "SYN-078",
+    "titulo": "Infraestrutura de análise na Azure",
+    "empresa": "Empresa Fictícia 78",
+    "localizacao": "Aveiro",
+    "modalidade": "Presencial",
+    "nivel": "Estágio",
+    "descricao": "Ajudar a organizar ambientes de dados com redes privadas e acessos geridos. O plano de estágio inclui montar um ambiente de ensaio sob supervisão.",
+    "competencias": [
+      "Azure",
+      "Bicep",
+      "Entra ID",
+      "Azure Monitor"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Cloud"
+  },
+  {
+    "id": "SYN-079",
+    "titulo": "Especialista em armazenamento na nuvem",
+    "empresa": "Empresa Fictícia 79",
+    "localizacao": "Viseu",
+    "modalidade": "Remoto",
+    "nivel": "Sénior",
+    "descricao": "Projetar a retenção de arquivos em armazenamento de objetos, incluindo recuperação regional, políticas de ciclo de vida e controlo de custos.",
+    "competencias": [
+      "AWS",
+      "S3",
+      "IAM",
+      "Terraform"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Cloud"
+  },
+  {
+    "id": "SYN-080",
+    "titulo": "Técnico de operações Google Cloud",
+    "empresa": "Empresa Fictícia 80",
+    "localizacao": "Leiria",
+    "modalidade": "Híbrido",
+    "nivel": "Júnior",
+    "descricao": "Acompanhar alertas de capacidade, ajustar quotas com orientação e registar incidentes em aplicações distribuídas por várias regiões.",
+    "competencias": [
+      "Google Cloud",
+      "Cloud Logging",
+      "IAM",
+      "Linux"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Cloud"
+  },
+  {
+    "id": "SYN-081",
+    "titulo": "Engenheiro de serviços geridos",
+    "empresa": "Empresa Fictícia 81",
+    "localizacao": "Faro",
+    "modalidade": "Híbrido",
+    "nivel": "Intermédio",
+    "descricao": "Operar bases de dados e filas geridas na nuvem. Rever cópias, atualizações e parâmetros para evitar interrupções durante os períodos de maior utilização.",
+    "competencias": [
+      "Azure SQL",
+      "Azure Service Bus",
+      "Azure Monitor"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Cloud"
+  },
+  {
+    "id": "SYN-082",
+    "titulo": "Engenharia de entrega contínua",
+    "empresa": "Empresa Fictícia 82",
+    "localizacao": "Lisboa",
+    "modalidade": "Híbrido",
+    "nivel": "Intermédio",
+    "descricao": "Manter os pipelines de CI/CD das aplicações que correm em Azure e Docker. Automatizar testes, publicar imagens e preparar a reversão das entregas que falham.",
+    "competencias": [
+      "Azure DevOps",
+      "Docker",
+      "CI/CD",
+      "Kubernetes"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "DevOps"
+  },
+  {
+    "id": "SYN-083",
+    "titulo": "Automatização de versões de bibliotecas",
+    "empresa": "Empresa Fictícia 83",
+    "localizacao": "Aveiro",
+    "modalidade": "Remoto",
+    "nivel": "Estágio",
+    "descricao": "Ajudar a publicar pacotes internos a partir de etiquetas de versão. O estágio inclui verificar dependências e automatizar a geração de notas de lançamento.",
+    "competencias": [
+      "GitHub Actions",
+      "Git",
+      "npm",
+      "Bash"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "DevOps"
+  },
+  {
+    "id": "SYN-084",
+    "titulo": "Operações de entrega em Kubernetes",
+    "empresa": "Empresa Fictícia 84",
+    "localizacao": "Porto",
+    "modalidade": "Remoto",
+    "nivel": "Sénior",
+    "descricao": "Definir como várias equipas promovem aplicações entre ambientes, incluindo sincronização declarativa, validação antes da entrega e recuperação de versões anteriores.",
+    "competencias": [
+      "Argo CD",
+      "Helm",
+      "Kubernetes",
+      "GitOps"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "DevOps"
+  },
+  {
+    "id": "SYN-085",
+    "titulo": "Técnico de integração de firmware",
+    "empresa": "Empresa Fictícia 85",
+    "localizacao": "Braga",
+    "modalidade": "Presencial",
+    "nivel": "Júnior",
+    "descricao": "Manter os agentes que compilam todas as alterações de firmware e enviam os artefactos para ensaio. Resolver falhas de compilação com as equipas de produto.",
+    "competencias": [
+      "Jenkins",
+      "CMake",
+      "Linux",
+      "Git"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "DevOps"
+  },
+  {
+    "id": "SYN-086",
+    "titulo": "Engenharia de fiabilidade para pagamentos",
+    "empresa": "Empresa Fictícia 86",
+    "localizacao": "Lisboa",
+    "modalidade": "Híbrido",
+    "nivel": "Sénior",
+    "descricao": "Definir objetivos de disponibilidade, melhorar alarmes acionáveis e conduzir revisões de incidentes para serviços de pagamentos de alto volume.",
+    "competencias": [
+      "Prometheus",
+      "Grafana",
+      "OpenTelemetry",
+      "SRE"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "DevOps"
+  },
+  {
+    "id": "SYN-087",
+    "titulo": "Engenheiro de ambientes de integração",
+    "empresa": "Empresa Fictícia 87",
+    "localizacao": "Viana do Castelo",
+    "modalidade": "Presencial",
+    "nivel": "Intermédio",
+    "descricao": "Preparar ambientes temporários para cada alteração de software, com dados de demonstração e limpeza automática no fim da revisão.",
+    "competencias": [
+      "GitLab CI",
+      "Docker Compose",
+      "Ansible",
+      "Linux"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "DevOps"
+  },
+  {
+    "id": "SYN-088",
+    "titulo": "Operador de plataformas de compilação",
+    "empresa": "Empresa Fictícia 88",
+    "localizacao": "Coimbra",
+    "modalidade": "Híbrido",
+    "nivel": "Júnior",
+    "descricao": "Diagnosticar filas lentas e dependências em falta nas compilações dos serviços internos. A função inclui documentar intervenções e manter imagens dos agentes de compilação.",
+    "competencias": [
+      "Buildkite",
+      "Linux",
+      "Docker",
+      "Bash"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "DevOps"
+  },
+  {
+    "id": "SYN-089",
+    "titulo": "Engenheiro de distribuição para lojas",
+    "empresa": "Empresa Fictícia 89",
+    "localizacao": "Leiria",
+    "modalidade": "Remoto",
+    "nivel": "Intermédio",
+    "descricao": "Automatizar a distribuição de aplicações para computadores em dezenas de lojas, com instalação gradual e confirmação da versão em cada equipamento.",
+    "competencias": [
+      "PowerShell",
+      "Git",
+      "Octopus Deploy",
+      "Windows"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "DevOps"
+  },
+  {
+    "id": "SYN-090",
+    "titulo": "Observabilidade de serviços internos",
+    "empresa": "Empresa Fictícia 90",
+    "localizacao": "Viseu",
+    "modalidade": "Híbrido",
+    "nivel": "Estágio",
+    "descricao": "Adicionar métricas e traços a um serviço com acompanhamento da equipa. Ajudar a criar um painel que permita localizar onde um pedido perdeu tempo.",
+    "competencias": [
+      "OpenTelemetry",
+      "Prometheus",
+      "Grafana"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "DevOps"
+  },
+  {
+    "id": "SYN-091",
+    "titulo": "Engenheiro de repositórios de artefactos",
+    "empresa": "Empresa Fictícia 91",
+    "localizacao": "Setúbal",
+    "modalidade": "Presencial",
+    "nivel": "Intermédio",
+    "descricao": "Manter registos de imagens e pacotes usados pelas equipas. Configurar a promoção entre ambientes e acompanhar retenção, disponibilidade e limpeza de versões antigas.",
+    "competencias": [
+      "Harbor",
+      "Artifactory",
+      "Docker",
+      "GitLab CI"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "DevOps"
+  },
+  {
+    "id": "SYN-092",
+    "titulo": "Automação de testes para reservas web",
+    "empresa": "Empresa Fictícia 92",
+    "localizacao": "Braga",
+    "modalidade": "Híbrido",
+    "nivel": "Júnior",
+    "descricao": "Com apoio de um mentor, automatizar em Python os percursos de reserva, alteração e cancelamento. Reproduzir falhas no navegador e documentar as verificações.",
+    "competencias": [
+      "Selenium",
+      "Python",
+      "pytest",
+      "Git"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "QA"
+  },
+  {
+    "id": "SYN-093",
+    "titulo": "Liderança de automação para reservas web",
+    "empresa": "Empresa Fictícia 93",
+    "localizacao": "Braga",
+    "modalidade": "Híbrido",
+    "nivel": "Sénior",
+    "descricao": "Definir a estratégia de testes para uma plataforma de reservas e orientar a equipa na manutenção da suite de automação em Python. A função exige experiência a gerir testes instáveis.",
+    "competencias": [
+      "Selenium",
+      "Python",
+      "pytest",
+      "Git"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "QA"
+  },
+  {
+    "id": "SYN-094",
+    "titulo": "Especialista em testes de carga",
+    "empresa": "Empresa Fictícia 94",
+    "localizacao": "Lisboa",
+    "modalidade": "Remoto",
+    "nivel": "Intermédio",
+    "descricao": "Preparar cenários de tráfego para uma bilheteira e rever tempos de resposta e taxas de erro sob carga. Ajudar a equipa a definir limites de aceitação antes das campanhas.",
+    "competencias": [
+      "k6",
+      "Grafana",
+      "HTTP",
+      "Testes de desempenho"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "QA"
+  },
+  {
+    "id": "SYN-095",
+    "titulo": "Validação de acessibilidade web",
+    "empresa": "Empresa Fictícia 95",
+    "localizacao": "Porto",
+    "modalidade": "Presencial",
+    "nivel": "Estágio",
+    "descricao": "Verificar com teclado e leitor de ecrã se os percursos de compra são utilizáveis. Registar passos de reprodução e voltar a validar as correções com supervisão.",
+    "competencias": [
+      "WCAG",
+      "NVDA",
+      "axe",
+      "Jira"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "QA"
+  },
+  {
+    "id": "SYN-096",
+    "titulo": "Administração de redes de campus",
+    "empresa": "Empresa Fictícia 96",
+    "localizacao": "Coimbra",
+    "modalidade": "Presencial",
+    "nivel": "Intermédio",
+    "descricao": "Gerir a segmentação de laboratórios e salas de aula, atualizar configurações e diagnosticar perdas de ligação entre edifícios.",
+    "competencias": [
+      "Cisco",
+      "VLAN",
+      "OSPF",
+      "Wireshark"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Networking"
+  },
+  {
+    "id": "SYN-097",
+    "titulo": "Planeamento de redes sem fios",
+    "empresa": "Empresa Fictícia 97",
+    "localizacao": "Aveiro",
+    "modalidade": "Híbrido",
+    "nivel": "Júnior",
+    "descricao": "Acompanhar medições de cobertura e ajustar os pontos de acesso de um armazém. Aprender a identificar interferências que afetam terminais móveis.",
+    "competencias": [
+      "Wi-Fi",
+      "Ekahau",
+      "RF",
+      "TCP/IP"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Networking"
+  },
+  {
+    "id": "SYN-098",
+    "titulo": "Engenheiro de ligações entre centros de dados",
+    "empresa": "Empresa Fictícia 98",
+    "localizacao": "Porto",
+    "modalidade": "Híbrido",
+    "nivel": "Sénior",
+    "descricao": "Planear a redundância das ligações de centros de dados e validar a convergência durante falhas simuladas. Acompanhar alterações de encaminhamento em produção.",
+    "competencias": [
+      "BGP",
+      "MPLS",
+      "Juniper",
+      "IPv6"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Networking"
+  },
+  {
+    "id": "SYN-099",
+    "titulo": "Técnico de conectividade em lojas",
+    "empresa": "Empresa Fictícia 99",
+    "localizacao": "Faro",
+    "modalidade": "Presencial",
+    "nivel": "Júnior",
+    "descricao": "Diagnosticar interrupções entre lojas e serviços centrais, rever endereços e encaminhar anomalias persistentes para a equipa de redes.",
+    "competencias": [
+      "SD-WAN",
+      "DHCP",
+      "DNS",
+      "TCP/IP"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Networking"
+  },
+  {
+    "id": "SYN-100",
+    "titulo": "Estágio em operação de rede metropolitana",
+    "empresa": "Empresa Fictícia 100",
+    "localizacao": "Setúbal",
+    "modalidade": "Presencial",
+    "nivel": "Estágio",
+    "descricao": "Documentar circuitos e confirmar o estado de portas de rede com acompanhamento. Ajudar a identificar falhas de configuração em intervenções programadas.",
+    "competencias": [
+      "SNMP",
+      "Switches",
+      "Fibra ótica",
+      "Zabbix"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Networking"
+  },
+  {
+    "id": "SYN-101",
+    "titulo": "Arquitetura de conectividade para escritórios",
+    "empresa": "Empresa Fictícia 101",
+    "localizacao": "Lisboa",
+    "modalidade": "Remoto",
+    "nivel": "Sénior",
+    "descricao": "Definir ligações redundantes e padrões de encaminhamento para novos escritórios. Rever o dimensionamento dos circuitos e estabelecer os critérios de aceitação.",
+    "competencias": [
+      "BGP",
+      "VPN",
+      "Fortinet",
+      "Redes"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Networking"
+  },
+  {
+    "id": "SYN-102",
+    "titulo": "Analista de utilização de transportes",
+    "empresa": "Empresa Fictícia 102",
+    "localizacao": "Lisboa",
+    "modalidade": "Híbrido",
+    "nivel": "Júnior",
+    "descricao": "Preparar indicadores de passageiros e atraso a partir dos registos de viagens. Usar Python para limpar dados e cruzar os resultados com tabelas SQL.",
+    "competencias": [
+      "Python",
+      "Pandas",
+      "SQL",
+      "Metabase"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Data Science"
+  },
+  {
+    "id": "SYN-103",
+    "titulo": "Modelação de procura de energia",
+    "empresa": "Empresa Fictícia 103",
+    "localizacao": "Coimbra",
+    "modalidade": "Remoto",
+    "nivel": "Intermédio",
+    "descricao": "Construir previsões horárias de consumo a partir de históricos e dados meteorológicos. Comparar modelos em janelas temporais e explicar intervalos de previsão.",
+    "competencias": [
+      "Python",
+      "Statsmodels",
+      "Séries Temporais",
+      "NumPy"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Data Science"
+  },
+  {
+    "id": "SYN-104",
+    "titulo": "Investigação de padrões de qualidade",
+    "empresa": "Empresa Fictícia 104",
+    "localizacao": "Aveiro",
+    "modalidade": "Presencial",
+    "nivel": "Estágio",
+    "descricao": "Analisar medições de uma linha de produção e identificar variáveis ligadas a desvios experimentais. Entregar uma análise exploratória documentada com acompanhamento.",
+    "competencias": [
+      "R",
+      "Estatística",
+      "ggplot2",
+      "SQL"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Data Science"
+  },
+  {
+    "id": "SYN-105",
+    "titulo": "Cientista de dados para planeamento de stocks",
+    "empresa": "Empresa Fictícia 105",
+    "localizacao": "Porto",
+    "modalidade": "Híbrido",
+    "nivel": "Sénior",
+    "descricao": "Definir modelos que estimem procura intermitente e incerteza para produtos com poucas vendas. Validar o impacto das previsões em cenários anteriores de reposição.",
+    "competencias": [
+      "Python",
+      "Séries Temporais",
+      "pandas",
+      "Probabilidade"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Data Science"
+  },
+  {
+    "id": "SYN-106",
+    "titulo": "Aprendizagem automática para pesquisa documental",
+    "empresa": "Empresa Fictícia 106",
+    "localizacao": "Lisboa",
+    "modalidade": "Remoto",
+    "nivel": "Intermédio",
+    "descricao": "Treinar e avaliar modelos de recuperação de documentos técnicos, incluindo a qualidade da pesquisa em consultas escritas com vocabulário informal.",
+    "competencias": [
+      "PyTorch",
+      "Embeddings",
+      "Sentence Transformers",
+      "Python"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Artificial Intelligence"
+  },
+  {
+    "id": "SYN-107",
+    "titulo": "Visão computacional para triagem agrícola",
+    "empresa": "Empresa Fictícia 107",
+    "localizacao": "Évora",
+    "modalidade": "Presencial",
+    "nivel": "Júnior",
+    "descricao": "Trabalhar com imagens de produtos e testar classificadores que detetem danos superficiais. Participar na revisão das anotações e dos erros em diferentes condições de iluminação.",
+    "competencias": [
+      "OpenCV",
+      "Python",
+      "PyTorch",
+      "Visão Computacional"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Artificial Intelligence"
+  },
+  {
+    "id": "SYN-108",
+    "titulo": "Engenharia de reconhecimento de fala",
+    "empresa": "Empresa Fictícia 108",
+    "localizacao": "Porto",
+    "modalidade": "Híbrido",
+    "nivel": "Sénior",
+    "descricao": "Melhorar a transcrição de gravações com ruído e variação regional. Definir conjuntos de avaliação, comparar modelos e reduzir erros em nomes próprios.",
+    "competencias": [
+      "ASR",
+      "PyTorch",
+      "Processamento de Áudio",
+      "WER"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Artificial Intelligence"
+  },
+  {
+    "id": "SYN-109",
+    "titulo": "Estágio em extração de informação",
+    "empresa": "Empresa Fictícia 109",
+    "localizacao": "Coimbra",
+    "modalidade": "Híbrido",
+    "nivel": "Estágio",
+    "descricao": "Ajudar a extrair datas e referências de correspondência administrativa através de modelos de linguagem. Verificar os resultados num conjunto anotado e classificar erros.",
+    "competencias": [
+      "spaCy",
+      "Python",
+      "NLP",
+      "Anotação"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Artificial Intelligence"
+  },
+  {
+    "id": "SYN-110",
+    "titulo": "Engenheiro de recomendação para catálogo",
+    "empresa": "Empresa Fictícia 110",
+    "localizacao": "Braga",
+    "modalidade": "Remoto",
+    "nivel": "Intermédio",
+    "descricao": "Construir candidatos a partir de interações históricas, ordenar sugestões com modelos supervisionados e avaliar a cobertura para produtos acabados de catalogar.",
+    "competencias": [
+      "Python",
+      "LightGBM",
+      "Ranking",
+      "MLflow"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Artificial Intelligence"
+  },
+  {
+    "id": "SYN-111",
+    "titulo": "Aprendizagem automática para classificação de imagens",
+    "empresa": "Empresa Fictícia 111",
+    "localizacao": "Aveiro",
+    "modalidade": "Presencial",
+    "nivel": "Sénior",
+    "descricao": "Desenhar o processo de treino de classificadores visuais, escolher dados de validação e medir a perda de qualidade quando sensores mudam entre máquinas.",
+    "competencias": [
+      "PyTorch",
+      "OpenCV",
+      "ONNX",
+      "Visão Computacional"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Artificial Intelligence"
+  },
+  {
+    "id": "SYN-112",
+    "titulo": "Operação de modelos de previsão",
+    "empresa": "Empresa Fictícia 112",
+    "localizacao": "Porto",
+    "modalidade": "Remoto",
+    "nivel": "Intermédio",
+    "descricao": "Colocar modelos já treinados em produção, acompanhar alterações na distribuição dos dados e definir critérios para ativar um novo treino.",
+    "competencias": [
+      "MLflow",
+      "Docker",
+      "Python",
+      "Model Monitoring"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Artificial Intelligence"
+  },
+  {
+    "id": "SYN-113",
+    "titulo": "Avaliação de respostas automáticas",
+    "empresa": "Empresa Fictícia 113",
+    "localizacao": "Leiria",
+    "modalidade": "Híbrido",
+    "nivel": "Júnior",
+    "descricao": "Construir exemplos de validação para um assistente que responde com base em manuais. Classificar erros de recuperação e casos em que os documentos não sustentam a resposta.",
+    "competencias": [
+      "Python",
+      "NLP",
+      "Avaliação de Modelos",
+      "RAG"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Artificial Intelligence"
+  },
+  {
+    "id": "SYN-114",
+    "titulo": "Investigação aplicada em otimização de modelos",
+    "empresa": "Empresa Fictícia 114",
+    "localizacao": "Viana do Castelo",
+    "modalidade": "Presencial",
+    "nivel": "Estágio",
+    "descricao": "Comparar versões compactas de um classificador executado num dispositivo com memória limitada. Medir a latência e documentar os erros introduzidos pela compressão.",
+    "competencias": [
+      "ONNX",
+      "Python",
+      "Quantização",
+      "NumPy"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Artificial Intelligence"
+  },
+  {
+    "id": "SYN-115",
+    "titulo": "Engenharia de deteção de anomalias em sensores",
+    "empresa": "Empresa Fictícia 115",
+    "localizacao": "Setúbal",
+    "modalidade": "Híbrido",
+    "nivel": "Intermédio",
+    "descricao": "Treinar modelos que sinalizem padrões pouco frequentes em vibrações de motores e rever alarmes com técnicos de manutenção. Validar o desempenho com medições de máquinas distintas.",
+    "competencias": [
+      "scikit-learn",
+      "Python",
+      "Séries Temporais",
+      "MLflow"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "Artificial Intelligence"
+  },
+  {
+    "id": "SYN-116",
+    "titulo": "Assistente de suporte a utilizadores",
+    "empresa": "Empresa Fictícia 116",
+    "localizacao": "Porto",
+    "modalidade": "Presencial",
+    "nivel": "Estágio",
+    "descricao": "Acompanhar a preparação de portáteis, a instalação de impressoras e o registo de pedidos. O atendimento é feito com supervisão e segue procedimentos documentados.",
+    "competencias": [
+      "Windows",
+      "Hardware",
+      "GLPI",
+      "Impressoras"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "IT Support"
+  },
+  {
+    "id": "SYN-117",
+    "titulo": "Técnico de suporte a postos de trabalho",
+    "empresa": "Empresa Fictícia 117",
+    "localizacao": "Lisboa",
+    "modalidade": "Híbrido",
+    "nivel": "Intermédio",
+    "descricao": "Resolver problemas de autenticação e aplicações em computadores de escritório. Rever pedidos recorrentes e preparar instruções para a equipa de primeira linha.",
+    "competencias": [
+      "Microsoft 365",
+      "Windows",
+      "Intune",
+      "ITIL"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "IT Support"
+  },
+  {
+    "id": "SYN-118",
+    "titulo": "Suporte informático de primeira linha",
+    "empresa": "Empresa Fictícia 118",
+    "localizacao": "Braga",
+    "modalidade": "Remoto",
+    "nivel": "Júnior",
+    "descricao": "Receber pedidos de colaboradores e guiá-los na recuperação de acesso, na configuração de correio e na ligação a aplicações internas. Escalar problemas fora do procedimento.",
+    "competencias": [
+      "Help Desk",
+      "Microsoft 365",
+      "Gestão de Incidentes"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "IT Support"
+  },
+  {
+    "id": "SYN-119",
+    "titulo": "Técnico de assistência em escolas",
+    "empresa": "Empresa Fictícia 119",
+    "localizacao": "Coimbra",
+    "modalidade": "Presencial",
+    "nivel": "Júnior",
+    "descricao": "Preparar computadores de salas de aula, repor configurações e substituir periféricos. Apoiar os professores durante a instalação de ferramentas de ensino.",
+    "competencias": [
+      "Windows",
+      "Linux",
+      "Hardware",
+      "Inventário"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "IT Support"
+  },
+  {
+    "id": "SYN-120",
+    "titulo": "Operações de gestão de equipamentos",
+    "empresa": "Empresa Fictícia 120",
+    "localizacao": "Aveiro",
+    "modalidade": "Híbrido",
+    "nivel": "Intermédio",
+    "descricao": "Preparar a adoção de novas versões dos sistemas operativos, controlar o inventário e acompanhar a recuperação de portáteis recolhidos.",
+    "competencias": [
+      "Intune",
+      "macOS",
+      "PowerShell",
+      "ITIL"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "IT Support"
+  },
+  {
+    "id": "SYN-121",
+    "titulo": "Suporte a aplicações de gestão",
+    "empresa": "Empresa Fictícia 121",
+    "localizacao": "Viseu",
+    "modalidade": "Híbrido",
+    "nivel": "Júnior",
+    "descricao": "Ajudar utilizadores a resolver erros de lançamento e de permissões num sistema de gestão. Recolher passos de reprodução para a equipa de desenvolvimento.",
+    "competencias": [
+      "ERP",
+      "Jira Service Management",
+      "Excel",
+      "SQL"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "IT Support"
+  },
+  {
+    "id": "SYN-122",
+    "titulo": "Coordenação de suporte em ambientes clínicos",
+    "empresa": "Empresa Fictícia 122",
+    "localizacao": "Lisboa",
+    "modalidade": "Presencial",
+    "nivel": "Sénior",
+    "descricao": "Priorizar incidentes que afetam a atividade clínica, coordenar as equipas de turno e manter procedimentos para falhas em postos de atendimento.",
+    "competencias": [
+      "ITIL",
+      "Help Desk",
+      "Windows",
+      "Gestão de Incidentes"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "IT Support"
+  },
+  {
+    "id": "SYN-123",
+    "titulo": "Suporte técnico para centros logísticos",
+    "empresa": "Empresa Fictícia 123",
+    "localizacao": "Leiria",
+    "modalidade": "Presencial",
+    "nivel": "Intermédio",
+    "descricao": "Diagnosticar falhas em terminais de inventário e impressoras de etiquetas. Confirmar a reposição do serviço com os responsáveis dos turnos.",
+    "competencias": [
+      "Android Enterprise",
+      "Zebra",
+      "Redes",
+      "ServiceNow"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "IT Support"
+  },
+  {
+    "id": "SYN-124",
+    "titulo": "Gestão de identidades no apoio interno",
+    "empresa": "Empresa Fictícia 124",
+    "localizacao": "Faro",
+    "modalidade": "Remoto",
+    "nivel": "Júnior",
+    "descricao": "Processar pedidos aprovados de criação de contas, recuperar acessos e ajudar utilizadores a configurar autenticação multifator.",
+    "competencias": [
+      "Entra ID",
+      "Microsoft 365",
+      "MFA",
+      "Help Desk"
+    ],
+    "fonte": "sintetica",
+    "url": null,
+    "categoria": "IT Support"
   }
 ]

@@ -39,3 +39,87 @@ SYN-037;Júnior - Software Tester;Testes de API, Postman;0;0;0;0;0;0
 SYN-038;Júnior - Network Technician;Cisco, TCP/IP, VLAN;0;0;0;0;0;0
 SYN-039;Júnior - System Administrator;Linux, Windows Server;0;0;0;0;0;0
 SYN-040;Júnior - Cloud Engineer;Azure, Docker, Linux;0;0;0;0;0;0
+SYN-041;Serviços de faturação;C#, .NET, SQL Server, REST API;2;2;0;0;0;0
+SYN-042;Programador de integrações clínicas;Java, Kotlin, RabbitMQ, JSON;1;1;0;0;0;0
+SYN-043;Engenheiro de processamento de encomendas;Go, PostgreSQL, gRPC, Kafka;1;1;0;0;0;0
+SYN-044;Desenvolvimento de serviços para biblioteca digital;TypeScript, NestJS, OpenAPI, Redis;1;1;0;0;0;0
+SYN-045;Programador de APIs para entregas;C#, .NET, SQL, REST API;2;2;0;0;0;0
+SYN-046;Programador de interfaces para bilheteira;React, TypeScript, WCAG, CSS;0;0;0;0;0;0
+SYN-047;Desenvolvimento de mapas interativos;JavaScript, MapLibre, GeoJSON, HTML;0;0;0;0;0;0
+SYN-048;Engenharia de sistemas de design;Storybook, React, TypeScript, Chromatic;0;0;0;0;0;0
+SYN-049;Programador de portais de formação;Svelte, JavaScript, CSS, Playwright;0;0;0;0;0;0
+SYN-050;Engenharia de desempenho web;Chrome DevTools, Vue, Lighthouse, Vite;0;0;0;0;0;0
+SYN-051;Construção de painéis de energia;Angular, TypeScript, RxJS, ECharts;0;0;0;0;0;0
+SYN-052;Interfaces para formulários públicos;Vue, TypeScript, HTML, Vitest;0;0;0;0;0;0
+SYN-053;Programador de componentes de arquivo;Lit, JavaScript, Web Components, CSS;0;0;0;0;0;0
+SYN-054;Aplicações para reservas desportivas;Django, HTMX, PostgreSQL;1;1;0;0;0;0
+SYN-055;Engenheiro de produto para gestão de inventário;React, Go, PostgreSQL, OpenAPI;1;1;0;0;0;0
+SYN-056;Portal de voluntariado;Laravel, PHP, Alpine.js, MySQL;1;1;0;0;0;0
+SYN-057;Programador de plataforma de manutenção;Vue, Node.js, SQLite, Vitest;1;1;0;0;0;0
+SYN-058;Produto para gestão de alojamento;Next.js, TypeScript, Prisma, PostgreSQL;1;1;0;0;0;0
+SYN-059;Portal de ordens de reparação;Angular, ASP.NET Core, SQL Server;1;1;0;0;0;0
+SYN-060;Aplicação de requisições para laboratórios;Ruby on Rails, Hotwire, PostgreSQL;1;1;0;0;0;0
+SYN-061;Engenharia de produto para mapas logísticos;SvelteKit, Kotlin, PostGIS, Grafana;1;1;0;0;0;0
+SYN-062;Programador de aplicações de bancada;C#, WPF, CSV, NUnit;0;0;0;0;0;0
+SYN-063;Engenheiro de simulação industrial;C++, CMake, Git, GoogleTest;0;0;0;0;0;0
+SYN-064;Ferramentas de automatização editorial;Python, XML, pytest, CLI;0;0;0;0;0;0
+SYN-065;Desenvolvimento de componentes de cartografia;Rust, GDAL, GeoPackage, Git;0;0;0;0;0;0
+SYN-066;Programador de ferramentas para edição de som;C++, Qt, FFmpeg, CMake;0;0;0;0;0;0
+SYN-067;Aplicações internas para planeamento ferroviário;Java, JavaFX, JUnit, Git;0;0;0;0;0;0
+SYN-068;Engenheiro de bibliotecas financeiras;Kotlin, Gradle, JUnit, BigDecimal;0;0;0;0;0;0
+SYN-069;Programador de utilitários de dados locais;Python, PySide, SQLite, pytest;0;0;0;0;0;0
+SYN-070;Analista de deteção e resposta;SIEM, Microsoft Sentinel, KQL, Logs;0;0;2;2;0;0
+SYN-071;Especialista em identidade e acessos;IAM, Entra ID, RBAC, SAML;0;0;1;1;0;0
+SYN-072;Monitorização de eventos de identidade;Linux, Logs, Entra ID, SIEM;0;0;2;2;0;0
+SYN-073;Analista de risco tecnológico;ISO 27001, Gestão de Risco, Auditoria;0;0;1;1;0;0
+SYN-074;Engenharia de plataformas Azure;Azure, Docker, Terraform, Kubernetes;0;0;0;0;0;0
+SYN-075;Operações de continuidade na nuvem;AWS, S3, AWS Backup, CloudWatch;0;0;0;0;0;0
+SYN-076;Engenheiro de migração de sistemas;Google Cloud, Compute Engine, Redes, Terraform;0;0;0;0;0;0
+SYN-077;Gestão de custos de infraestrutura;FinOps, BigQuery, SQL, Google Cloud;0;0;0;0;1;1
+SYN-078;Infraestrutura de análise na Azure;Azure, Bicep, Entra ID, Azure Monitor;0;0;0;0;0;0
+SYN-079;Especialista em armazenamento na nuvem;AWS, S3, IAM, Terraform;0;0;0;0;0;0
+SYN-080;Técnico de operações Google Cloud;Google Cloud, Cloud Logging, IAM, Linux;0;0;0;0;0;0
+SYN-081;Engenheiro de serviços geridos;Azure SQL, Azure Service Bus, Azure Monitor;0;0;0;0;0;0
+SYN-082;Engenharia de entrega contínua;Azure DevOps, Docker, CI/CD, Kubernetes;0;0;0;0;0;0
+SYN-083;Automatização de versões de bibliotecas;GitHub Actions, Git, npm, Bash;0;0;0;0;0;0
+SYN-084;Operações de entrega em Kubernetes;Argo CD, Helm, Kubernetes, GitOps;0;0;0;0;0;0
+SYN-085;Técnico de integração de firmware;Jenkins, CMake, Linux, Git;0;0;0;0;0;0
+SYN-086;Engenharia de fiabilidade para pagamentos;Prometheus, Grafana, OpenTelemetry, SRE;0;0;0;0;0;0
+SYN-087;Engenheiro de ambientes de integração;GitLab CI, Docker Compose, Ansible, Linux;0;0;0;0;0;0
+SYN-088;Operador de plataformas de compilação;Buildkite, Linux, Docker, Bash;0;0;0;0;0;0
+SYN-089;Engenheiro de distribuição para lojas;PowerShell, Git, Octopus Deploy, Windows;0;0;0;0;0;0
+SYN-090;Observabilidade de serviços internos;OpenTelemetry, Prometheus, Grafana;0;0;0;0;0;0
+SYN-091;Engenheiro de repositórios de artefactos;Harbor, Artifactory, Docker, GitLab CI;0;0;0;0;0;0
+SYN-092;Automação de testes para reservas web;Selenium, Python, pytest, Git;0;0;0;0;0;0
+SYN-093;Liderança de automação para reservas web;Selenium, Python, pytest, Git;0;0;0;0;0;0
+SYN-094;Especialista em testes de carga;k6, Grafana, HTTP, Testes de desempenho;0;0;0;0;0;0
+SYN-095;Validação de acessibilidade web;WCAG, NVDA, axe, Jira;0;0;0;0;0;0
+SYN-096;Administração de redes de campus;Cisco, VLAN, OSPF, Wireshark;0;0;0;0;0;0
+SYN-097;Planeamento de redes sem fios;Wi-Fi, Ekahau, RF, TCP/IP;0;0;0;0;0;0
+SYN-098;Engenheiro de ligações entre centros de dados;BGP, MPLS, Juniper, IPv6;0;0;0;0;0;0
+SYN-099;Técnico de conectividade em lojas;SD-WAN, DHCP, DNS, TCP/IP;0;0;0;0;0;0
+SYN-100;Estágio em operação de rede metropolitana;SNMP, Switches, Fibra ótica, Zabbix;0;0;0;0;0;0
+SYN-101;Arquitetura de conectividade para escritórios;BGP, VPN, Fortinet, Redes;0;0;0;0;0;0
+SYN-102;Analista de utilização de transportes;Python, Pandas, SQL, Metabase;0;0;0;0;2;2
+SYN-103;Modelação de procura de energia;Python, Statsmodels, Séries Temporais, NumPy;0;0;0;0;1;1
+SYN-104;Investigação de padrões de qualidade;R, Estatística, ggplot2, SQL;0;0;0;0;1;1
+SYN-105;Cientista de dados para planeamento de stocks;Python, Séries Temporais, pandas, Probabilidade;0;0;0;0;1;1
+SYN-106;Aprendizagem automática para pesquisa documental;PyTorch, Embeddings, Sentence Transformers, Python;0;0;0;0;0;0
+SYN-107;Visão computacional para triagem agrícola;OpenCV, Python, PyTorch, Visão Computacional;0;0;0;0;0;0
+SYN-108;Engenharia de reconhecimento de fala;ASR, PyTorch, Processamento de Áudio, WER;0;0;0;0;0;0
+SYN-109;Estágio em extração de informação;spaCy, Python, NLP, Anotação;0;0;0;0;0;0
+SYN-110;Engenheiro de recomendação para catálogo;Python, LightGBM, Ranking, MLflow;0;0;0;0;1;1
+SYN-111;Aprendizagem automática para classificação de imagens;PyTorch, OpenCV, ONNX, Visão Computacional;0;0;0;0;0;0
+SYN-112;Operação de modelos de previsão;MLflow, Docker, Python, Model Monitoring;0;0;0;0;0;0
+SYN-113;Avaliação de respostas automáticas;Python, NLP, Avaliação de Modelos, RAG;0;0;0;0;0;0
+SYN-114;Investigação aplicada em otimização de modelos;ONNX, Python, Quantização, NumPy;0;0;0;0;0;0
+SYN-115;Engenharia de deteção de anomalias em sensores;scikit-learn, Python, Séries Temporais, MLflow;0;0;0;0;1;1
+SYN-116;Assistente de suporte a utilizadores;Windows, Hardware, GLPI, Impressoras;0;0;0;0;0;0
+SYN-117;Técnico de suporte a postos de trabalho;Microsoft 365, Windows, Intune, ITIL;0;0;0;0;0;0
+SYN-118;Suporte informático de primeira linha;Help Desk, Microsoft 365, Gestão de Incidentes;0;0;0;0;0;0
+SYN-119;Técnico de assistência em escolas;Windows, Linux, Hardware, Inventário;0;0;0;0;0;0
+SYN-120;Operações de gestão de equipamentos;Intune, macOS, PowerShell, ITIL;0;0;0;0;0;0
+SYN-121;Suporte a aplicações de gestão;ERP, Jira Service Management, Excel, SQL;0;0;0;0;0;0
+SYN-122;Coordenação de suporte em ambientes clínicos;ITIL, Help Desk, Windows, Gestão de Incidentes;0;0;0;0;0;0
+SYN-123;Suporte técnico para centros logísticos;Android Enterprise, Zebra, Redes, ServiceNow;0;0;0;0;0;0
+SYN-124;Gestão de identidades no apoio interno;Entra ID, Microsoft 365, MFA, Help Desk;0;0;0;0;0;0

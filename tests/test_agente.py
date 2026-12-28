@@ -1,10 +1,10 @@
-import unittest
+﻿import unittest
 from unittest.mock import ANY, call, patch
 
 import requests
 
 from src.agente import (
-    METODO_EMBEDDINGS, METODO_TFIDF, executar_pesquisa, planear, recolher_ofertas
+    COMPARAR, METODO_EMBEDDINGS, METODO_TFIDF, executar_pesquisa, planear, recolher_ofertas
 )
 
 
@@ -20,6 +20,68 @@ class TestAgente(unittest.TestCase):
             "limite": 1,
             "limite_api": 50
         }
+
+    @patch("src.ranking_embeddings.ordenar_por_embeddings", return_value=[])
+    @patch("src.ranking_tfidf.ordenar_por_tfidf", return_value=[{}])
+    @patch("src.itjobs_api.pesquisar_varios_termos")
+    def test_comparacao_partilha_ofertas(self, pesquisar, tfidf, embeddings):
+        """Uma lista vazia de um método não provoca outra recolha."""
+        from src.normalizacao import normalizar_oferta
+        from src.filtros import filtrar_ofertas
+
+        self.pedido.update(fonte="ITJobs API", metodo=COMPARAR)
+        oferta = {"title": "Backend", "company": {"name": "Exemplo"}, "slug": "backend"}
+        pesquisar.return_value = [
+            dict(oferta, id=1, locations=[{"name": "Porto"}]),
+            dict(oferta, id=2, locations=[{"name": "Lisboa"}])
+        ]
+        with patch("src.normalizacao.normalizar_oferta", wraps=normalizar_oferta) as normalizar, \
+                patch("src.agente.filtrar_ofertas", wraps=filtrar_ofertas) as filtrar:
+            resultados, estado = executar_pesquisa(self.pedido)
+
+        pesquisar.assert_called_once_with(pesquisa="Backend, SQL", limit=50, registo=ANY)
+        self.assertEqual(normalizar.call_count, 2)
+        filtrar.assert_called_once()
+        ofertas = tfidf.call_args.args[0]
+        self.assertEqual([o["id"] for o in ofertas], ["ITJ-1"])
+        for ordenar in (tfidf, embeddings):
+            ordenar.assert_called_once_with(ofertas, "Backend SQL", limite=1)
+            self.assertIs(ordenar.call_args.args[0], ofertas)
+        self.assertEqual(resultados[METODO_EMBEDDINGS], [])
+        self.assertEqual(estado["recomendadas"], {METODO_TFIDF: 1, METODO_EMBEDDINGS: 0})
+
+    @patch("src.ranking_embeddings.ordenar_por_embeddings", side_effect=[[], [{}]])
+    @patch("src.ranking_tfidf.ordenar_por_tfidf", side_effect=[[], [{}]])
+    @patch("src.itjobs_api.pesquisar_varios_termos")
+    def test_comparacao_com_tentativa_alternativa(self, pesquisar, tfidf, embeddings):
+        """Cada tentativa recolhe uma vez e entrega o mesmo lote aos dois métodos."""
+        self.pedido.update(fonte="ITJobs API", metodo=COMPARAR)
+        oferta = {"title": "Backend SQL", "company": {"name": "Exemplo"}, "slug": "backend",
+                  "locations": [{"name": "Porto"}]}
+        pesquisar.side_effect = [[dict(oferta, id=1)], [dict(oferta, id=2)]]
+        executar_pesquisa(self.pedido)
+        self.assertEqual(pesquisar.call_args_list, [
+            call(pesquisa="Backend, SQL", limit=50, registo=ANY),
+            call(pesquisa="", limit=50, registo=ANY)
+        ])
+        self.assertEqual(tfidf.call_count, 2)
+        self.assertEqual(tfidf.call_args_list, embeddings.call_args_list)
+        for indice, chamada in enumerate(tfidf.call_args_list):
+            ofertas, perfil = chamada.args
+            self.assertIs(ofertas, embeddings.call_args_list[indice].args[0])
+            self.assertEqual([o["id"] for o in ofertas], [f"ITJ-{indice + 1}"])
+            self.assertEqual(perfil, "Backend SQL")
+
+    @patch("src.ranking_embeddings.ordenar_por_embeddings", return_value=[{}])
+    @patch("src.ranking_tfidf.ordenar_por_tfidf", side_effect=ValueError("interno"))
+    def test_comparacao_parcial(self, tfidf, embeddings):
+        """Uma falha no primeiro método permite executar o segundo."""
+        self.pedido.update(metodo=COMPARAR)
+        resultados, estado = executar_pesquisa(self.pedido)
+        self.assertEqual(estado["estado"], "Parcial")
+        self.assertEqual(resultados[METODO_EMBEDDINGS], [{}])
+        self.assertIn("TF-IDF", estado["erros"][METODO_TFIDF])
+        self.assertNotIn("interno", str(estado))
 
     def test_plano(self):
         """Distingue fontes, termos, filtros e métodos."""

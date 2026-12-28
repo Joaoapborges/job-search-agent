@@ -10,6 +10,11 @@ class TestInterface(unittest.TestCase):
 
     def setUp(self):
         """Prepara uma pesquisa local sem pedidos à API."""
+        pasta = TemporaryDirectory()
+        self.addCleanup(pasta.cleanup)
+        memoria = patch("src.memoria.FICHEIRO", Path(pasta.name) / "memoria.json")
+        memoria.start()
+        self.addCleanup(memoria.stop)
         self.app = AppTest.from_file("../app.py", default_timeout=30).run()
         self.app.text_input[0].set_value("Backend SQL")
         self.app.text_input[1].set_value("Porto")
@@ -70,6 +75,33 @@ class TestInterface(unittest.TestCase):
         self.assertFalse(self.app.metric)
         self.assertIn("TF-IDF", self.app.error[0].value)
 
+    @patch("src.ranking_embeddings.ordenar_por_embeddings")
+    def test_comparacao_visual(self, ordenar):
+        """Cada coluna apresenta a sua lista, mesmo com uma falha parcial."""
+        ordenar.side_effect = lambda ofertas, perfil, limite: [
+            dict(ofertas[0], titulo="Teste semântico", pontuacao=0.4321)
+        ]
+        self.app.radio(key="metodo").set_value("Comparar ambos")
+        self.app.button[0].click().run()
+        self.assertFalse(self.app.exception)
+        colunas = self.app.get("column")
+        primeira = next(i for i, coluna in enumerate(colunas)
+                        if coluna.subheader and coluna.subheader[0].value.startswith("1. "))
+        esquerda, direita = colunas[primeira:primeira + 2]
+        self.assertEqual(direita.subheader[0].value, "1. Teste semântico")
+        barra = direita.get("progress")[0].proto
+        self.assertEqual(barra.text, "Similaridade: 0.4321")
+        self.assertEqual(barra.value, 43)
+        self.assertTrue(colunas[primeira + 2].subheader[0].value.startswith("2. "))
+        self.assertFalse(colunas[primeira + 3].subheader)
+        self.assertIn("não são diretamente comparáveis", self.app.info[-1].value)
+
+        ordenar.side_effect = OSError
+        self.app.button[0].click().run()
+        self.assertFalse(self.app.exception)
+        self.assertIn("modelo de embeddings", self.app.error[0].value)
+        self.assertTrue(self.app.get("progress"))
+
     def test_memoria_e_texto_livre(self):
         """Guarda, recupera e limpa opções sem persistir o texto livre."""
         with TemporaryDirectory() as pasta:
@@ -78,32 +110,29 @@ class TestInterface(unittest.TestCase):
                 self.app.radio(key="modo").set_value("Texto livre").run()
                 self.app.text_area[0].set_value("Procuro estágio em Backend SQL")
                 self.app.selectbox(key="limite").set_value(10)
-                self.app.checkbox[0].check()
                 self.app.button[0].click().run()
                 self.assertFalse(self.app.exception)
                 self.assertTrue(self.app.get("progress"))
                 self.assertNotIn("Backend SQL", ficheiro.read_text(encoding="utf-8"))
                 nova = AppTest.from_file("../app.py", default_timeout=30).run()
-                self.assertEqual(nova.selectbox(key="limite").value, 5)
-                nova.sidebar.button[0].click().run()
                 self.assertFalse(nova.exception)
                 self.assertEqual(nova.selectbox(key="limite").value, 10)
                 self.assertEqual(nova.text_area[0].value, "")
-                nova.sidebar.button[1].click().run()
+                nova.sidebar.button[0].click().run()
                 self.assertFalse(ficheiro.exists())
 
     @patch("src.memoria.guardar_preferencias")
     @patch("src.memoria.carregar_preferencias")
     @patch("src.itjobs_api.pesquisar_ofertas", return_value=[])
     def test_recuperar_selecoes(self, pesquisar, carregar, guardar):
-        """Recupera as seleções manuais sem ativar a gravação."""
+        """Recupera as seleções manuais ao iniciar a aplicação."""
         from src.memoria import opcoes_seguras
 
         carregar.return_value = opcoes_seguras({
             "fonte": "ITJobs API", "areas": ["Backend"], "competencias": ["Python"],
             "limite_api": 100, "filtros": {"modalidade": "Remoto"}
         })
-        self.app.sidebar.button[0].click().run()
+        self.app = AppTest.from_file("../app.py", default_timeout=30).run()
         self.app.button[0].click().run()
         self.assertFalse(self.app.exception)
         self.assertEqual(self.app.selectbox(key="modalidade").value, "Remoto")
@@ -111,7 +140,7 @@ class TestInterface(unittest.TestCase):
                          {"limit": 100, "pesquisa": "Backend"})
         texto = " ".join(item.value for item in self.app.expander[0].text)
         self.assertIn("Backend, Python", texto)
-        guardar.assert_not_called()
+        guardar.assert_called_once()
 
     @patch("src.itjobs_api.pesquisar_ofertas", return_value=[])
     @patch("src.ranking_embeddings.carregar_modelo")
