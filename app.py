@@ -80,7 +80,7 @@ with st.form("pesquisa"):
     with col1:
         localizacao = st.text_input(
             "Localização", key="localizacao",
-            placeholder="Ex.: Porto, Lisboa, Braga"
+            placeholder="Ex.: Porto"
         )
 
         modalidade = st.selectbox(

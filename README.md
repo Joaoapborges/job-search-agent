@@ -12,7 +12,7 @@ py -3.13 -m venv .venv
 .\.venv\Scripts\python.exe -m pip check
 ```
 
-As 40 ofertas sintéticas já estão incluídas em `data/ofertas_sinteticas.json`. Para a demonstração com TF-IDF e dados sintéticos, basta instalar as dependências.
+As 124 ofertas sintéticas já estão incluídas em `data/ofertas_sinteticas.json`. Para a demonstração com TF-IDF e dados sintéticos, basta instalar as dependências.
 
 ### Configuração opcional
 
@@ -55,17 +55,35 @@ git diff --check
 
 Os testes usam `unittest`, simulam o acesso ao ITJobs e o modelo de embeddings e exercitam a interface com o AppTest do Streamlit. Não precisam de uma chave válida.
 
-## Reproduzir as experiências
+## Reproduzir a comparação do relatório
 
-Consultar o [protocolo](avaliacao/LEIAME.md), os [seis perfis](avaliacao/perfis.csv) e os [rótulos preliminares](avaliacao/rotulos_preliminares.csv), sujeitos a validação humana. Os comandos seguintes usam o modelo real. **Guardar primeiro uma cópia dos dois CSV de resultados**, pois os scripts substituem os ficheiros em cada execução. Para preservar a versão apresentada, executar numa cópia do projeto.
+O TF-IDF e os embeddings ordenam as mesmas [124 ofertas sintéticas](data/ofertas_sinteticas.json) para cada um dos [seis perfis](avaliacao/perfis.csv). São três áreas, Backend, Segurança e Análise de Dados, cada uma com uma pesquisa por palavras-chave e outra em linguagem natural. A comparação usa o JSON local, sem filtros adicionais, planeamento semântico ou pedidos à API do ITJobs.
+
+Depois de obter cada ranking, o script consulta os [rótulos de relevância](avaliacao/rotulos_preliminares.csv) para calcular a Precision@5 e a nDCG@5. Os critérios de atribuição dos graus 0, 1 e 2 estão no [protocolo de avaliação](avaliacao/README.md).
+
+Na primeira utilização, se o modelo de embeddings ainda não estiver disponível no computador, descarregá-lo com ligação à Internet a partir da raiz do projeto:
 
 ```powershell
-.\.venv\Scripts\python.exe -m avaliacao.comparar
-.\.venv\Scripts\python.exe -m avaliacao.comportamento
+.\.venv\Scripts\python.exe -c "from src.ranking_embeddings import carregar_modelo; carregar_modelo()"
 ```
 
-- [Comparação dos rankings](avaliacao/resultados.csv) — usa as mesmas 40 ofertas e os mesmos seis perfis, sem filtros nem planeamento semântico. Mede Precision@5, nDCG@5, número de recomendações e tempo médio de três execuções por perfil após aquecimento. A carga inicial do modelo é medida separadamente. Os tempos dependem da máquina.
-- [Comportamento do agente](avaliacao/comportamento.csv) — usa regras locais e um modelo real para identificar áreas. A ampliação, o timeout e a chave inválida usam respostas simuladas do ITJobs. Não são feitos pedidos reais à API nestas experiências.
+Com o modelo já disponível localmente, executar a comparação em modo offline:
+
+```powershell
+$env:HF_HUB_OFFLINE = "1"
+$env:TRANSFORMERS_OFFLINE = "1"
+.\.venv\Scripts\python.exe -m avaliacao.comparar
+```
+
+O comando substitui o [CSV de resultados](avaliacao/resultados.csv) com uma linha por perfil e método. O tempo médio inclui três execuções por perfil após aquecimento. O carregamento inicial do modelo é medido à parte e os tempos variam consoante o computador.
+
+### Verificação do comportamento do agente
+
+O comando abaixo executa cenários de planeamento e recuperação. A ampliação, o timeout e a chave inválida usam respostas simuladas do ITJobs. Os resultados são guardados em [comportamento.csv](avaliacao/comportamento.csv).
+
+```powershell
+.\.venv\Scripts\python.exe -m avaliacao.comportamento
+```
 
 ## Organização do código
 

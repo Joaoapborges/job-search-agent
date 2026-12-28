@@ -2,7 +2,7 @@
 
 Os rótulos são **preliminares e sujeitos à validação do estudante**. Foram
 preparados antes de executar os rankings desta experiência, a partir dos títulos,
-descrições e competências das 40 ofertas sintéticas. Não houve um avaliador
+descrições e competências das 124 ofertas sintéticas. Não houve um avaliador
 independente. Os perfis terminados em 1 usam palavras-chave e os terminados
 em 2 exprimem o mesmo interesse em linguagem natural. Ver `perfis.csv`.
 
@@ -30,13 +30,15 @@ Na raiz do projeto, com o modelo já disponível localmente, usar PowerShell.
 
 ```powershell
 $env:HF_HUB_OFFLINE = "1"
+$env:TRANSFORMERS_OFFLINE = "1"
 .\.venv\Scripts\python.exe -m avaliacao.comparar
 .\.venv\Scripts\python.exe -m avaliacao.comportamento
 .\.venv\Scripts\python.exe -m unittest discover -s tests
 ```
 
-O primeiro script produz `resultados.csv`. Os dois métodos recebem as mesmas
-40 ofertas, na mesma ordem, sem filtros ou planeamento, e o mesmo texto por
+O primeiro script usa apenas o JSON local e produz `resultados.csv`.
+Os dois métodos recebem as mesmas
+124 ofertas, na mesma ordem, sem filtros ou planeamento, e o mesmo texto por
 perfil. Precision@5 divide por cinco o número de graus positivos. nDCG@5
 usa ganho 2 elevado ao grau menos 1 e desconto por log2 da posição mais 1.
 O ideal usa os cinco maiores graus de todo o corpus. As médias dão o mesmo
